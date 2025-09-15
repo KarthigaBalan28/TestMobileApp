@@ -1,0 +1,27 @@
+{
+    "AS_Label_i2dca90bca6347b98ae0f7957b61edeb": {
+        "id": "AS_Label_i2dca90bca6347b98ae0f7957b61edeb",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onTouchEnd_bfa998da65e84c0f95a49a9493e6415a",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "lblDeviceStatusOnClick",
+            "display": "lblDeviceStatusOnClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

@@ -1,0 +1,22 @@
+{
+    "AS_NativeContainer_c405c5f5a53c46d2916cfae305e7ab04": {
+        "id": "AS_NativeContainer_c405c5f5a53c46d2916cfae305e7ab04",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "u849f564df6e41ab979bc900083476f5"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ae5d98b959da447dbcadb026741b881a",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.scan(eventobject);",
+            "parentId": null
+        }]
+    }
+}

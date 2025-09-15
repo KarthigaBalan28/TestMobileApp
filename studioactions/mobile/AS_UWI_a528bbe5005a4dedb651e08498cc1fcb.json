@@ -1,0 +1,30 @@
+{
+    "AS_UWI_a528bbe5005a4dedb651e08498cc1fcb": {
+        "id": "AS_UWI_a528bbe5005a4dedb651e08498cc1fcb",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "name": "error",
+            "datatype": "collection"
+        }],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__i62a20e8df234ae1a8b38a508005da41",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "errorCallback",
+            "display": "errorCallback",
+            "inputparams": [{
+                "name": "error"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

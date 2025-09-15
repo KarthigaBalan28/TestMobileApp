@@ -1,0 +1,151 @@
+{
+    "classname": "ApproveNotificationMobileSDK",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "g23cfaba026848a389e31ddd821f6383",
+                    "paramList": [],
+                    "propertyKey": "retrieveTransactionIds",
+                    "pw": {
+                        "displayName": "retrieveTransactionIds",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "f4d291181aa44bbea96d23029b40406c",
+                    "paramList": [],
+                    "propertyKey": "showAuthentication",
+                    "pw": {
+                        "displayName": "showAuthentication",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ceec183d0fff477b8408acaaaf359219",
+                    "paramList": [],
+                    "propertyKey": "retrieveTransaction",
+                    "pw": {
+                        "displayName": "retrieveTransaction",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "i0f4fbd8ee9443c8806151c4beb84098",
+                    "paramList": [],
+                    "propertyKey": "updateTDSContent",
+                    "pw": {
+                        "displayName": "updateTDSContent",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "e9f3f1b7f01b45d7b0012b29d51ed78d",
+                    "paramList": [],
+                    "propertyIndex": 1,
+                    "propertyKey": "onCompletion",
+                    "pw": {
+                        "displayName": "onCompletion",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "aaf99912907545b19783796683fc95df",
+                    "paramList": [],
+                    "propertyIndex": 2,
+                    "propertyKey": "onRetrieveNotificationsCallback",
+                    "pw": {
+                        "displayName": "onRetrieveNotificationsCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "j044c03d10424fdca52aa95142f6bf27",
+                    "paramList": [],
+                    "propertyIndex": 3,
+                    "propertyKey": "onUpdatePasswordCB",
+                    "pw": {
+                        "displayName": "onUpdatePasswordCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ecc2c63d388a40a4b7aa68b84a224ca1",
+                    "paramList": [],
+                    "propertyIndex": 4,
+                    "propertyKey": "retriveTransactionCallbackCB",
+                    "pw": {
+                        "displayName": "retriveTransactionCallbackCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Write",
+                    "defaultValue": "",
+                    "group": "General",
+                    "kuid": "d9f5c8c2918b452e9ddc63fec046fdc9",
+                    "originalPropertyKey": "transactionID",
+                    "propertyIndex": 1,
+                    "propertyKey": "transactionID",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "transactionID",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "c84b9a13f1354b82954aa33b6c8acf2f",
+                    "type": "string",
+                    "value": ""
+                }
+            ],
+            "passthrough": []
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.hid",
+    "version": "1.0.0"
+}

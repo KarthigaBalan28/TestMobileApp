@@ -1,0 +1,96 @@
+{
+    "AS_FlexContainer_b4a54a354daf423d801b67a176a3a0c7": {
+        "id": "AS_FlexContainer_b4a54a354daf423d801b67a176a3a0c7",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmBankDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__f286193e5508478ba679be1a84cd4599",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": "frmBankDashboard",
+            "widgetId": "flxExtraMenus",
+            "propertyName": "isVisible",
+            "propertyValue": "true",
+            "itemKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "widgetKUID": "f6309f1e31154597a154c70b8a0de796",
+            "isSkinProperty": false,
+            "wType": "FlexContainer",
+            "forkedPlatform": "all",
+            "parentId": null,
+            "widgetPath": "this.view.flxExtraMenus"
+        }, {
+            "id": "MOVE_ACTION_d7037deb42fb469b9b079462a55ee908",
+            "type": "MOVE_ACTION",
+            "itemType": "FORM",
+            "itemId": "frmBankDashboard",
+            "widgetId": "flxMenusAnim",
+            "itemKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "widgetKUID": "cf7e2122961e447b95b38edc057926bc",
+            "wType": "FlexContainer",
+            "animationObject": {
+                "bottom": "-100%",
+                "anchorPoint": {},
+                "stepConfig": {
+                    "timingFunction": "kony.anim.EASE"
+                }
+            },
+            "config": {
+                "delay": "0",
+                "iterationCount": 1,
+                "fillMode": "kony.anim.FILL_MODE_FORWARDS",
+                "duration": "1"
+            },
+            "start": "Immediately",
+            "parentAnimation": "MOVE_ACTION_hc2e01c1518e46cc82b05feeea74ff31",
+            "animationId": "MOVE_ACTION_d7037deb42fb469b9b079462a55ee908",
+            "displayAnimationId": "MOVE_ACTION_d7037deb42fb469b9b079462a55ee908",
+            "forkedPlatform": "all",
+            "parentId": null,
+            "widgetPath": "this.view.flxMenusAnim"
+        }, {
+            "id": "MOVE_ACTION_hc2e01c1518e46cc82b05feeea74ff31",
+            "type": "MOVE_ACTION",
+            "itemType": "FORM",
+            "itemId": "frmBankDashboard",
+            "widgetId": "flxMenusAnim",
+            "itemKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "widgetKUID": "cf7e2122961e447b95b38edc057926bc",
+            "wType": "FlexContainer",
+            "animationObject": {
+                "anchorPoint": {},
+                "stepConfig": {
+                    "timingFunction": "kony.anim.EASE"
+                },
+                "bottom": "-20%"
+            },
+            "config": {
+                "delay": "0",
+                "iterationCount": 1,
+                "fillMode": "kony.anim.FILL_MODE_FORWARDS",
+                "duration": "500"
+            },
+            "start": "Immediately",
+            "animationId": "MOVE_ACTION_hc2e01c1518e46cc82b05feeea74ff31",
+            "displayAnimationId": "MOVE_ACTION_hc2e01c1518e46cc82b05feeea74ff31",
+            "forkedPlatform": "all",
+            "parentId": null,
+            "widgetPath": "this.view.flxMenusAnim"
+        }]
+    }
+}

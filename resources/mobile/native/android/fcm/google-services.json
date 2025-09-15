@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "898261586694",
+    "project_id": "majorbankmobileapp",
+    "storage_bucket": "majorbankmobileapp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898261586694:android:5228e0ad094aec34e64487",
+        "android_client_info": {
+          "package_name": "com.hidglobal.ia.konySDKDemo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "898261586694-n51p2b5iq8hfe2bkq3ruommn3k59m67l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChVUK3JqVswSB93gHCy5u9yclHxhqD0i8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "898261586694-n51p2b5iq8hfe2bkq3ruommn3k59m67l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

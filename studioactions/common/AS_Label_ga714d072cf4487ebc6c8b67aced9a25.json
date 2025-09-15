@@ -1,0 +1,27 @@
+{
+    "AS_Label_ga714d072cf4487ebc6c8b67aced9a25": {
+        "id": "AS_Label_ga714d072cf4487ebc6c8b67aced9a25",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onTouchEnd_e2a78f29724f4a469739faff9938c0da",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "editFriendlyNameButtonOnClick",
+            "display": "editFriendlyNameButtonOnClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "AS_Label_d6220a7fa70c408b89f05a6beb443a0b": {
+        "id": "AS_Label_d6220a7fa70c408b89f05a6beb443a0b",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__h87e6ccb56874201b10e065ff98d1909",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "editFriendlyNameButtonOnClick",
+            "display": "editFriendlyNameButtonOnClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

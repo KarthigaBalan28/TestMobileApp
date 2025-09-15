@@ -1,0 +1,55 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "43.33%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "16.67%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s4f889a0d79d4128bc548dafaa0f2e80",
+    "_top_": {
+        "type": "string",
+        "value": "22.22%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "65%"
+    },
+    "allboxes": [],
+    "canUpdateUI": true,
+    "children": [
+        "flxQRCode"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxQRCodeMain",
+    "info": null,
+    "isvisible": true,
+    "kuid": "i79acf47d23a4f878118643bb85b4a46",
+    "layouttype": 2,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxScanLogo",
+    "pf": "frmBankDashboard",
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 1
+}

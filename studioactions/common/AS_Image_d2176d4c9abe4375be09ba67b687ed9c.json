@@ -1,0 +1,27 @@
+{
+    "AS_Image_d2176d4c9abe4375be09ba67b687ed9c": {
+        "id": "AS_Image_d2176d4c9abe4375be09ba67b687ed9c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "KUID": "u7147e5ce7774979b4f382e1ba69cc76",
+            "type": "userwidgets"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_c6b9ba1776354af6ac421176984136bd",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.view.flxErrorPwd.setVisibility(false);",
+            "parentId": null
+        }]
+    }
+}

@@ -1,0 +1,23 @@
+{
+    "AS_Button_fbaaef4a94a246dea9c66d3278e9343c": {
+        "id": "AS_Button_fbaaef4a94a246dea9c66d3278e9343c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_f5eb7985227041b6b5dcd4a1d44d6b3e",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.view.lblAlertMessage.text = \"\";\nthis.view.flxAlertUI.setVisibility(false);\nthis.handler.call(this,true);",
+            "parentId": null
+        }]
+    }
+}

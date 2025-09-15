@@ -1,0 +1,20 @@
+{
+  "android": {},
+  "androidwearos": {},
+  "background_color": "eeeeeeff",
+  "bg_type": "one",
+  "border_color": "eeeeeeff",
+  "border_style": "plain",
+  "border_type": 0,
+  "border_width": 0,
+  "desktopweb": {
+    "font_name": "Gotham-Book"
+  },
+  "ipad": {},
+  "iphone": {},
+  "isDefaultSkin": false,
+  "kuid": "s638cbfb0a2f490e8cb8cd41d1228388",
+  "tabrcandroid": {},
+  "wType": "FlexContainer",
+  "watchos": {}
+}

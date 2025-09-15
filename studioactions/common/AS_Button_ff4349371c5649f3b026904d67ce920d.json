@@ -1,0 +1,27 @@
+{
+    "AS_Button_ff4349371c5649f3b026904d67ce920d": {
+        "id": "AS_Button_ff4349371c5649f3b026904d67ce920d",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__d470380acc4d46f8a788281cbf0b9c42",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "passwordSubmitOnClick",
+            "display": "passwordSubmitOnClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

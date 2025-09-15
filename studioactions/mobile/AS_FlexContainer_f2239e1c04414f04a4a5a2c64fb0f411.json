@@ -1,0 +1,28 @@
+{
+    "AS_FlexContainer_f2239e1c04414f04a4a5a2c64fb0f411": {
+        "id": "AS_FlexContainer_f2239e1c04414f04a4a5a2c64fb0f411",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmBankDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "OPEN_URL_d439c6d7d3464d12b6c0c1f463919792",
+            "type": "OPEN_URL",
+            "url": "https://www.hidglobal.com/solutions/consumer-authentication"
+        }]
+    }
+}

@@ -1,0 +1,20 @@
+{
+    "AS_FlexContainer_a98fb26a95ab438eb9124cefaaecc0c2": {
+        "id": "AS_FlexContainer_a98fb26a95ab438eb9124cefaaecc0c2",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "collection",
+            "name": "context"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_ce336b35f8bc448caa9c2c76a7440e72",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "alert(\"clicked on mark read!!!\");",
+            "callbackType": null
+        }]
+    }
+}

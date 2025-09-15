@@ -1,0 +1,59 @@
+{
+    "AS_FlexContainer_jd8f55aeca5b4b129a49c3a5220acf50": {
+        "id": "AS_FlexContainer_jd8f55aeca5b4b129a49c3a5220acf50",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmBankDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "MOVE_ACTION_aab8906cb3e6470c8eca61bf8a11cc91",
+            "type": "MOVE_ACTION",
+            "itemType": "FORM",
+            "itemId": "frmBankDashboard",
+            "widgetId": "flxMenusAnim",
+            "itemKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "widgetKUID": "cf7e2122961e447b95b38edc057926bc",
+            "wType": "FlexContainer",
+            "animationObject": {
+                "bottom": "-100%",
+                "anchorPoint": {},
+                "stepConfig": {
+                    "timingFunction": "kony.anim.EASE"
+                }
+            },
+            "config": {
+                "delay": "0",
+                "iterationCount": 1,
+                "fillMode": "kony.anim.FILL_MODE_FORWARDS",
+                "duration": "500"
+            },
+            "start": "Immediately",
+            "animationId": "MOVE_ACTION_aab8906cb3e6470c8eca61bf8a11cc91",
+            "displayAnimationId": "MOVE_ACTION_aab8906cb3e6470c8eca61bf8a11cc91",
+            "forkedPlatform": "all",
+            "widgetPath": "this.view.flxMenusAnim"
+        }, {
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__df05248abdd341cd8f1572c5700432a1",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": "frmBankDashboard",
+            "widgetId": "flxExtraMenus",
+            "propertyName": "isVisible",
+            "propertyValue": "false",
+            "itemKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "widgetKUID": "f6309f1e31154597a154c70b8a0de796",
+            "isSkinProperty": false,
+            "wType": "FlexContainer",
+            "forkedPlatform": "all",
+            "widgetPath": "this.view.flxExtraMenus"
+        }]
+    }
+}

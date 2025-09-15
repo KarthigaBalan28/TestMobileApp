@@ -1,0 +1,27 @@
+{
+    "android": {
+        "font_name": "Helvetica",
+        "font_size": 144,
+        "isForked": false
+    },
+    "background_color": "00000000",
+    "bg_type": "one",
+    "border_color": "00000000",
+    "border_style": "plain",
+    "border_type": 0,
+    "border_width": 0,
+    "fontSizeInPx": true,
+    "font_color": "000000ff",
+    "font_name": "Helvetica",
+    "font_size": 50,
+    "font_style": "normal",
+    "font_weight": "normal",
+    "iphone": {
+        "font_name": "Helvetica",
+        "font_size": 110,
+        "isForked": false
+    },
+    "isDefaultSkin": false,
+    "kuid": "sa35ea8156764b4e9fce306958d5b85f",
+    "wType": "Label"
+}

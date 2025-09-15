@@ -1,0 +1,23 @@
+{
+    "AS_FlexContainer_e75552ba19884e2bba6d9b8fba8b2e55": {
+        "id": "AS_FlexContainer_e75552ba19884e2bba6d9b8fba8b2e55",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmScanQRForApprove",
+            "type": "forms",
+            "platform": null,
+            "KUID": "j19c248a86134fc199b790c89ef1212a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_dcd0bae3b604459dbc2dffc6dd29f0fa",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.toggleCamera();",
+            "callbackType": null
+        }]
+    }
+}

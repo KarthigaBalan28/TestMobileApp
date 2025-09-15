@@ -1,0 +1,26 @@
+{
+    "AS_Button_cd9befc77a684d6cbea724f50b5b5300": {
+        "id": "AS_Button_cd9befc77a684d6cbea724f50b5b5300",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onClick_d91f6cd2348347dcbaad734f24b8c7a9",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "registerFIDOOnClick",
+            "display": "registerFIDOOnClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

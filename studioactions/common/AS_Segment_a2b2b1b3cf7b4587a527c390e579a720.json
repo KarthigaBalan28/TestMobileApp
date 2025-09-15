@@ -1,0 +1,33 @@
+{
+    "AS_Segment_a2b2b1b3cf7b4587a527c390e579a720": {
+        "id": "AS_Segment_a2b2b1b3cf7b4587a527c390e579a720",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "number",
+            "name": "sectionNumber"
+        }, {
+            "datatype": "number",
+            "name": "rowNumber"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__j9693796212443308df0d5bc0be238d0",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "imgOptionsButtononClick",
+            "display": "imgOptionsButtononClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

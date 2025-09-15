@@ -1,0 +1,28 @@
+{
+    "AS_FlexContainer_c0764d6da1184027b38326c0b4eebf67": {
+        "id": "AS_FlexContainer_c0764d6da1184027b38326c0b4eebf67",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1",
+            "name": "frmBankDashboard",
+            "platform": "",
+            "type": "forms"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__f8da817844db466eaeaa073d4b4d8baf",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "flxPasswordReset",
+            "display": "flxPasswordReset",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

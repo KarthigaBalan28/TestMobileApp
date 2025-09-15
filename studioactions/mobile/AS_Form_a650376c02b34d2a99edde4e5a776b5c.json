@@ -1,0 +1,28 @@
+{
+    "AS_Form_a650376c02b34d2a99edde4e5a776b5c": {
+        "id": "AS_Form_a650376c02b34d2a99edde4e5a776b5c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmStart",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bab8c58e03124f39979e37a60d34e982"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__j6dd18413d054d16b58860c4e861979c",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "init",
+            "display": "init",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

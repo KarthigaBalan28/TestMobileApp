@@ -1,0 +1,28 @@
+{
+    "AS_Form_b6450475d4dd474f8d4d6c74f4d01ba5": {
+        "id": "AS_Form_b6450475d4dd474f8d4d6c74f4d01ba5",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmAddBene",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ea863dcac56e49ad8dcbe1b7c4a30ae2"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__i6e5b493dcdb4ecbbc8a5ea28cd16cb9",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "preShow",
+            "display": "preShow",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

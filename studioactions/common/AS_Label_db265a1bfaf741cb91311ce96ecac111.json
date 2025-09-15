@@ -1,0 +1,27 @@
+{
+    "AS_Label_db265a1bfaf741cb91311ce96ecac111": {
+        "id": "AS_Label_db265a1bfaf741cb91311ce96ecac111",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onTouchEnd_aa2ccf47de2f402aa74c2f56eb589efb",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "deletedeviceButtonClick",
+            "display": "deletedeviceButtonClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "AS_Label_a7bd3a5bf742474e8003c19e6b4c3578": {
+        "id": "AS_Label_a7bd3a5bf742474e8003c19e6b4c3578",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__d8bb5f209051410283d3e6be501c419e",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "deletedeviceButtonClick",
+            "display": "deletedeviceButtonClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

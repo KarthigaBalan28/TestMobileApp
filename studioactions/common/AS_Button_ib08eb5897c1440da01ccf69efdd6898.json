@@ -1,0 +1,21 @@
+{
+    "AS_Button_ib08eb5897c1440da01ccf69efdd6898": {
+        "id": "AS_Button_ib08eb5897c1440da01ccf69efdd6898",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onClick_b0b7b64505fa402f8d2d4a50bb39f41b",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "passwordSubmitOnClick",
+            "display": "passwordSubmitOnClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

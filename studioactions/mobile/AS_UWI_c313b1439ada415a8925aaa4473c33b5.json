@@ -1,0 +1,29 @@
+{
+    "AS_UWI_c313b1439ada415a8925aaa4473c33b5": {
+        "id": "AS_UWI_c313b1439ada415a8925aaa4473c33b5",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__f95a3a1074af4f058b2e320d23fb12bc",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "signTransactionFailure",
+            "display": "signTransactionFailure",
+            "inputparams": [{
+                "name": "exception"
+            }, {
+                "name": "message"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

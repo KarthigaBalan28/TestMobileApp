@@ -1,0 +1,105 @@
+{
+    "models": {
+        "mobile": {
+            "class": "GraphLinksModel",
+            "linkDataArray": [],
+            "nodeDataArray": [
+                {
+                    "formKUID": "ea863dcac56e49ad8dcbe1b7c4a30ae2",
+                    "formName": "frmAddBene",
+                    "isStartupForm": false,
+                    "key": "ea863dcac56e49ad8dcbe1b7c4a30ae2",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "ee4e24d181b74ce48517aa0ae26787c1",
+                    "formName": "frmBankDashboard",
+                    "isStartupForm": false,
+                    "key": "ee4e24d181b74ce48517aa0ae26787c1",
+                    "loc": "368 354.845263671875",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "psaf99eae08b9511eba6f351b092a133a5",
+                    "formName": "frmBankDashboardPage",
+                    "isStartupForm": false,
+                    "key": "psaf99eae08b9511eba6f351b092a133a5",
+                    "loc": "188 184.845263671875",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "e758116a66da4ee38b2d71544be0ffeb",
+                    "formName": "frmDummy",
+                    "isStartupForm": false,
+                    "key": "e758116a66da4ee38b2d71544be0ffeb",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "h1eadacb3ce3475289331323d6bb48bf",
+                    "formName": "frmNotification",
+                    "isStartupForm": false,
+                    "key": "h1eadacb3ce3475289331323d6bb48bf",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "edc956ca7bb54054a87604d801cbc643",
+                    "formName": "frmPreLoginDashboard",
+                    "isStartupForm": false,
+                    "key": "edc956ca7bb54054a87604d801cbc643",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "bd55b01a65464adda9ffc8a642ebbc73",
+                    "formName": "frmScanQR",
+                    "isStartupForm": false,
+                    "key": "bd55b01a65464adda9ffc8a642ebbc73",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "j19c248a86134fc199b790c89ef1212a",
+                    "formName": "frmScanQRForApprove",
+                    "isStartupForm": false,
+                    "key": "j19c248a86134fc199b790c89ef1212a",
+                    "loc": "538 524.7544921875",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "c86caea5d6b24098bd546b90c52fe025",
+                    "formName": "FrmSplash",
+                    "isStartupForm": true,
+                    "key": "c86caea5d6b24098bd546b90c52fe025",
+                    "loc": "188 784.845263671875",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "bab8c58e03124f39979e37a60d34e982",
+                    "formName": "frmStart",
+                    "isStartupForm": false,
+                    "key": "bab8c58e03124f39979e37a60d34e982",
+                    "loc": "8 24.845263671875003",
+                    "thumbnailURL": null
+                },
+                {
+                    "formKUID": "j9ed1049bfcb49efa854c22a4c80b8c6",
+                    "formName": "frmTransfer",
+                    "isStartupForm": false,
+                    "key": "j9ed1049bfcb49efa854c22a4c80b8c6",
+                    "loc": "8 624.845263671875",
+                    "thumbnailURL": null
+                }
+            ]
+        }
+    },
+    "nodeLocation": {
+        "androidwear": [],
+        "desktop": [],
+        "mobile": [],
+        "tablet": [],
+        "watch": []
+    }
+}

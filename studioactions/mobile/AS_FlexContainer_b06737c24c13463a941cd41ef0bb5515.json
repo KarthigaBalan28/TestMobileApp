@@ -1,0 +1,28 @@
+{
+    "AS_FlexContainer_b06737c24c13463a941cd41ef0bb5515": {
+        "id": "AS_FlexContainer_b06737c24c13463a941cd41ef0bb5515",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmPreLoginDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "edc956ca7bb54054a87604d801cbc643"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "OPEN_URL_h0305c8bd4484c47891fac943b996f1b",
+            "type": "OPEN_URL",
+            "url": "https://www.hidglobal.com/solutions/consumer-authentication"
+        }]
+    }
+}

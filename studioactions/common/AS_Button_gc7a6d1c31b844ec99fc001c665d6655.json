@@ -1,0 +1,27 @@
+{
+    "AS_Button_gc7a6d1c31b844ec99fc001c665d6655": {
+        "id": "AS_Button_gc7a6d1c31b844ec99fc001c665d6655",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f",
+            "name": "userwidgetmodel",
+            "type": "userwidgets"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION___fd0b7fbd0ea048aab9e41e9630e98784",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "changePasswordOnClick",
+            "display": "changePasswordOnClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

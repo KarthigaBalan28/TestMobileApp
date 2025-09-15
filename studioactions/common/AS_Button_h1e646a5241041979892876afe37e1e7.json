@@ -1,0 +1,27 @@
+{
+    "AS_Button_h1e646a5241041979892876afe37e1e7": {
+        "id": "AS_Button_h1e646a5241041979892876afe37e1e7",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f",
+            "name": "userwidgetmodel",
+            "type": "userwidgets"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION___b3d5a067db9d46fb859c276287b4e89c",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "registerApproveOnClick",
+            "display": "registerApproveOnClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

@@ -1,0 +1,98 @@
+{
+  "android": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "isForked": true,
+    "shadow": {
+      "br": 50,
+      "color": "002d56ff",
+      "inner": false,
+      "nm": 0,
+      "x": 0,
+      "y": 1
+    }
+  },
+  "androidwearos": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "isForked": true
+  },
+  "background_color": "00000000",
+  "bg_type": "one",
+  "border_color": "ffffff47",
+  "border_radius": 8,
+  "border_style": "custom",
+  "border_type": 0,
+  "border_width": 1,
+  "desktopweb": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "bottom_left_border_color": "ffffff47",
+    "bottom_left_border_radius": 8,
+    "bottom_left_border_style": "rc",
+    "bottom_left_border_width": 1,
+    "bottom_right_border_color": "ffffff47",
+    "bottom_right_border_radius": 8,
+    "bottom_right_border_style": "rc",
+    "bottom_right_border_width": 1,
+    "isForked": true,
+    "shadow": {
+      "br": 50,
+      "color": "002d56ff",
+      "inner": false,
+      "nm": 0,
+      "x": 0,
+      "y": 1
+    },
+    "top_left_border_color": "ffffff47",
+    "top_left_border_radius": 8,
+    "top_left_border_style": "rc",
+    "top_left_border_width": 1,
+    "top_right_border_color": "ffffff47",
+    "top_right_border_radius": 8,
+    "top_right_border_style": "rc",
+    "top_right_border_width": 1
+  },
+  "ipad": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "isForked": true,
+    "shadow": {
+      "br": 50,
+      "color": "002d56ff",
+      "inner": false,
+      "nm": 0,
+      "x": 0,
+      "y": 1
+    }
+  },
+  "iphone": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "isForked": true,
+    "shadow": {
+      "br": 50,
+      "color": "002d56ff",
+      "inner": false,
+      "nm": 0,
+      "x": 0,
+      "y": 1
+    }
+  },
+  "isDefaultSkin": false,
+  "kuid": "sb6f9fcf48c247cc840521b59a5672c5",
+  "tabrcandroid": {
+    "background_color": "ffffff66",
+    "bg_type": "one",
+    "isForked": true,
+    "shadow": {
+      "br": 50,
+      "color": "002d56ff",
+      "inner": false,
+      "nm": 0,
+      "x": 0,
+      "y": 1
+    }
+  },
+  "wType": "FlexContainer"
+}

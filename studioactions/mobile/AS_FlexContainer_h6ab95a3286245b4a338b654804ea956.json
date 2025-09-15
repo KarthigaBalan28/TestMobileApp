@@ -1,0 +1,18 @@
+{
+    "AS_FlexContainer_h6ab95a3286245b4a338b654804ea956": {
+        "id": "AS_FlexContainer_h6ab95a3286245b4a338b654804ea956",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "language": "js",
+        "actions": []
+    }
+}

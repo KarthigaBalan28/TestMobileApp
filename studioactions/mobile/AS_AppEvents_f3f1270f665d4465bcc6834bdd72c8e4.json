@@ -1,0 +1,28 @@
+{
+    "AS_AppEvents_f3f1270f665d4465bcc6834bdd72c8e4": {
+        "id": "AS_AppEvents_f3f1270f665d4465bcc6834bdd72c8e4",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__dd58ee1c969b492a864f557c56bd31d0",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "registerNotifications",
+            "display": "registerNotifications",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "module"
+        }, {
+            "id": "ADD_SNIPPET_e66c30433aef46049b390cdd9936dcd9",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "HidRmsSDKManager.startSdkAndAssignStopCallbacks()",
+            "parentId": null,
+            "callbackType": null
+        }]
+    }
+}

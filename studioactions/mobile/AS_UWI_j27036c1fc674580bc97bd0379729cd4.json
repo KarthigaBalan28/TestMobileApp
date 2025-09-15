@@ -1,0 +1,27 @@
+{
+    "AS_UWI_j27036c1fc674580bc97bd0379729cd4": {
+        "id": "AS_UWI_j27036c1fc674580bc97bd0379729cd4",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__b5a633bce644459a823a15c3aa2d17ae",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "signTransactionSuccess",
+            "display": "signTransactionSuccess",
+            "inputparams": [{
+                "name": "otp"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

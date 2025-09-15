@@ -1,0 +1,12 @@
+{
+  "background_color": "c00000ff",
+  "bg_type": "one",
+  "border_color": "c00000ff",
+  "border_radius": 30,
+  "border_style": "custom",
+  "border_type": 0,
+  "border_width": 1,
+  "isDefaultSkin": false,
+  "kuid": "s83686737e0e40be8c9b973fd5e91ca4",
+  "wType": "FlexContainer"
+}

@@ -1,0 +1,33 @@
+{
+    "AS_FlexContainer_c573017034a242abaa94dfb9f9bb7239": {
+        "id": "AS_FlexContainer_c573017034a242abaa94dfb9f9bb7239",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmBankDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "SEND_EMAIL_df767c938cd44ad59c713cea23379801",
+            "type": "SEND_EMAIL",
+            "torecipients": ["consumerauth@hidglobal.com"],
+            "ccrecipients": null,
+            "bccrecipients": null,
+            "messagebody": "Please contact me, I am interested in receiving further information about this HID Global  application.",
+            "subject": "I am interested in more information",
+            "ismessagebodyhtml": false
+        }]
+    }
+}

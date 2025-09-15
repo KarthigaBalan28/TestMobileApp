@@ -1,0 +1,25 @@
+{
+    "AS_UWI_b133894d0c26449ca785662d49793424": {
+        "id": "AS_UWI_b133894d0c26449ca785662d49793424",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmStart",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bab8c58e03124f39979e37a60d34e982"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__h6f1fdc7c17f48b1987c5c317cbce43e",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "onSuccessCB",
+            "display": "onSuccessCB",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

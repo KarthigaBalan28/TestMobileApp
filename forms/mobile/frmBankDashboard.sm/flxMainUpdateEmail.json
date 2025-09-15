@@ -1,0 +1,60 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "60%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s21f90a327824f5182c8dcbd70d333f4",
+    "_width_": {
+        "type": "string",
+        "value": "90%"
+    },
+    "allboxes": [],
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "50.00%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "children": [
+        "flxHeaderUpdateEmail",
+        "flxNewEmail",
+        "flxConfirmEmail",
+        "flxbtnUpdateEmail",
+        "flxErrorEmail"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "id": "flxMainUpdateEmail",
+    "info": null,
+    "isvisible": true,
+    "kuid": "f82117b2ac8e481e997158280de5e9de",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "flxUpdateEmail",
+    "pf": "frmBankDashboard",
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 20
+}

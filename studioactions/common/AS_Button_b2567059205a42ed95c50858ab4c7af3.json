@@ -1,0 +1,21 @@
+{
+    "AS_Button_b2567059205a42ed95c50858ab4c7af3": {
+        "id": "AS_Button_b2567059205a42ed95c50858ab4c7af3",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_onClick_b5da5332de14454dac977e257d086eac",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "btnBackonClick",
+            "display": "btnBackonClick",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

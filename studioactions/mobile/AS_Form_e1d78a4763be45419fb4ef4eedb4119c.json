@@ -1,0 +1,27 @@
+{
+    "AS_Form_e1d78a4763be45419fb4ef4eedb4119c": {
+        "id": "AS_Form_e1d78a4763be45419fb4ef4eedb4119c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmScanQRForApprove",
+            "type": "forms",
+            "platform": null,
+            "KUID": "j19c248a86134fc199b790c89ef1212a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ide_preShow_je69f8a39853464399cdd66edb81fa6e",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "preShow",
+            "display": "preShow",
+            "inputparams": [],
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

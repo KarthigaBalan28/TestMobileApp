@@ -1,0 +1,28 @@
+{
+    "AS_Form_e895b09540b84fa19b2fdcdc459387c0": {
+        "id": "AS_Form_e895b09540b84fa19b2fdcdc459387c0",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmPreLoginDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "edc956ca7bb54054a87604d801cbc643"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__hf58db32ce004c139645bb3ba5e11a25",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "preShow",
+            "display": "preShow",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "AS_FlexContainer_j918f9ee23374da3afa34eb4a9105c96": {
+        "id": "AS_FlexContainer_j918f9ee23374da3afa34eb4a9105c96",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmPreLoginDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "edc956ca7bb54054a87604d801cbc643"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "OPEN_URL_hfd5555cb7284097b6d78502e5ea2950",
+            "type": "OPEN_URL",
+            "url": "https://www.hidglobal.com/sites/default/files/resource_files/iams-temenos-offering-xb.pdf"
+        }]
+    }
+}

@@ -1,0 +1,29 @@
+{
+    "AS_UWI_efff73c0f08c40bfb0d35129813feb63": {
+        "id": "AS_UWI_efff73c0f08c40bfb0d35129813feb63",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__f681f646097648fb93aae8d1a96f7760",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "pwdPromtCallback",
+            "display": "pwdPromtCallback",
+            "inputparams": [{
+                "name": "eventType"
+            }, {
+                "name": "eventCode"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

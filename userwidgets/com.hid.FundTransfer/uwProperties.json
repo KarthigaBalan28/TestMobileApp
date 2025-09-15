@@ -1,0 +1,175 @@
+{
+    "classname": "FundTransfer",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "j9c0054ff25c489fa8f5a3ff9bec493a",
+                    "paramList": [],
+                    "propertyKey": "resetUI",
+                    "pw": {
+                        "displayName": "resetUI",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "fdca2707017f45f281e11c118d36bf1b",
+                    "paramList": [],
+                    "propertyIndex": 1,
+                    "propertyKey": "onSuccess",
+                    "pw": {
+                        "displayName": "onSuccess",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "jb950c8174444b1db3d9b12e0bc4bf71",
+                    "paramList": [],
+                    "propertyIndex": 2,
+                    "propertyKey": "showLoading",
+                    "pw": {
+                        "displayName": "showLoading",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "g59f7d4523004781b52ab0b883e4d92e",
+                    "paramList": [],
+                    "propertyIndex": 3,
+                    "propertyKey": "onPasswordPrompt",
+                    "pw": {
+                        "displayName": "onPasswordPrompt",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "aefeee61ea3d41a58ce4c20cd2cc1caf",
+                    "paramList": [],
+                    "propertyIndex": 4,
+                    "propertyKey": "onConfirmationPrompt",
+                    "pw": {
+                        "displayName": "onConfirmationPrompt",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Write",
+                    "defaultValue": "",
+                    "group": "General",
+                    "kuid": "ebd1aff0df354d3a99cbdc56c9c6dc9f",
+                    "originalPropertyKey": "username",
+                    "propertyIndex": 8,
+                    "propertyKey": "username",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "username",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "TRANSACT",
+                    "group": "General",
+                    "kuid": "b1caa2e1a38c4c80b3905540a9e3d124",
+                    "originalPropertyKey": "mode",
+                    "propertyIndex": 9,
+                    "propertyKey": "mode",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "mode",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": true,
+                    "group": "General",
+                    "kuid": "c6d862a109fa48f6b518d3a75c75e3fc",
+                    "originalPropertyKey": "isRMS",
+                    "propertyIndex": 10,
+                    "propertyKey": "isRMS",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isRMS",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "fbf74de477544fcfbf2ee9c76f616b36",
+                    "type": "boolean",
+                    "value": "true/false"
+                }
+            ],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "b2e97853ac7048bd94a808dcb02db255",
+                    "originalPropertyKey": "skin",
+                    "propertyIndex": 7,
+                    "propertyKey": "skin5",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "skin",
+                        "dependencyConditions": {},
+                        "dependentKeysKUIDs": null,
+                        "displayName": "Normal",
+                        "isHiddenInTool": false,
+                        "srcWidget": "flxTransferSuccess",
+                        "wType": "FlexContainer"
+                    },
+                    "srcWgtKUID": "j1b5e6195b4143ed80898ebd4532a948"
+                }
+            ]
+        },
+        "widgets": {
+            "expose": [
+                {
+                    "kuid": "j2bae0ef34b9466d99e498441d16f0f7",
+                    "propertyKey": "lblTransferError",
+                    "srcWgtKUID": "i9d9eae7f968404591c5c26c4bef4dee"
+                }
+            ],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.hid",
+    "version": "1.0.0"
+}

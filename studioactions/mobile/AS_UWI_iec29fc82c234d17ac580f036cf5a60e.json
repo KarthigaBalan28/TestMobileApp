@@ -1,0 +1,15 @@
+{
+    "AS_UWI_iec29fc82c234d17ac580f036cf5a60e": {
+        "id": "AS_UWI_iec29fc82c234d17ac580f036cf5a60e",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmBankDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "ee4e24d181b74ce48517aa0ae26787c1"
+        },
+        "language": "js",
+        "actions": []
+    }
+}

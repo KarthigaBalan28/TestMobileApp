@@ -1,0 +1,57 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "60%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "7%"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "sa84d002f1a64eb397a1b10e64a4e2d4",
+    "_text_": "Done",
+    "_top_": {
+        "type": "string",
+        "value": "11dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "40%"
+    },
+    "canUpdateUI": true,
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 5,
+    "displaytext": true,
+    "focusskin": "sb61751e748b4827aeff9158e8f8e282",
+    "id": "btnEditFriendlyNameDone",
+    "ide_onClick": "AS_Button_ecc0ec8b0c6647578fb34ace163ec182",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "d295296a4c014739b8d9f3cbea58d5af",
+    "name": "kony.ui.Button",
+    "parent": "flxEditFriendlyNameButton",
+    "pf": "userwidgetmodel",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+	"texti18n": "i18n.hid.mb.usermanagement.done",
+    "wType": "Button",
+    "zindex": 1
+}

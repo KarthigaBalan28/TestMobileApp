@@ -1,0 +1,27 @@
+{
+    "AS_Button_b45e06dce4cc4ebba892c8155b710793": {
+        "id": "AS_Button_b45e06dce4cc4ebba892c8155b710793",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__d9d2939bc1ad46e7a6f89383a5a14eb3",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "btnBackonClick",
+            "display": "btnBackonClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

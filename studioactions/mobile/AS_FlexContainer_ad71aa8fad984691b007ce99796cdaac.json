@@ -1,0 +1,26 @@
+{
+    "AS_FlexContainer_ad71aa8fad984691b007ce99796cdaac": {
+        "id": "AS_FlexContainer_ad71aa8fad984691b007ce99796cdaac",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "collection",
+            "name": "context"
+        }],
+        "contextObj": {
+            "KUID": "f65b21ae3eec4a578dbf6e2edf21a08f",
+            "name": "CopyHIDUsersTemplate",
+            "platform": "",
+            "type": "templates"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_abdb753c10ed45dbb4d58b3b18dab039",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.onDeleteRow(eventobject,context);",
+            "parentId": null
+        }]
+    }
+}

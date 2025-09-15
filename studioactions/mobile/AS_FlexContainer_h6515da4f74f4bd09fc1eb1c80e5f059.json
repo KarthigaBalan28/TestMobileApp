@@ -1,0 +1,20 @@
+{
+    "AS_FlexContainer_h6515da4f74f4bd09fc1eb1c80e5f059": {
+        "id": "AS_FlexContainer_h6515da4f74f4bd09fc1eb1c80e5f059",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "collection",
+            "name": "context"
+        }],
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_ja094cf7d3c544bfa121fb73e3e60629",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.onDeleteRow(eventobject,context);",
+            "callbackType": null
+        }]
+    }
+}

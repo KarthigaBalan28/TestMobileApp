@@ -1,0 +1,33 @@
+{
+    "AS_Label_f82808873dc04e1ebc89db877aa3bafa": {
+        "id": "AS_Label_f82808873dc04e1ebc89db877aa3bafa",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__ee181c2fb7434e13a6dae61d3c16300f",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "lblDeviceStatusOnClick",
+            "display": "lblDeviceStatusOnClick",
+            "inputparams": [],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

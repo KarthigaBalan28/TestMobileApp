@@ -1,0 +1,23 @@
+{
+    "AS_Segment_if923b1c66144dd19caa3fe7683d0395": {
+        "id": "AS_Segment_if923b1c66144dd19caa3fe7683d0395",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "number",
+            "name": "sectionNumber"
+        }, {
+            "datatype": "number",
+            "name": "rowNumber"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "uf8f24207cf84e3fa0a1e66d9edad62f"
+        },
+        "language": "js",
+        "actions": []
+    }
+}

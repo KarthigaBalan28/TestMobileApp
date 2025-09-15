@@ -1,0 +1,64 @@
+{
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "60%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "5%"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 6,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "sdc230d3a59c4d94a6fb494dadef86d7",
+    "_top_": {
+        "type": "string",
+        "value": "20%"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "90%"
+    },
+    "allboxes": [],
+    "android": {
+        "height": {
+            "type": "string",
+            "value": "70%"
+        }
+    },
+    "canUpdateUI": true,
+    "children": [
+        "flxQRCodeHeader",
+        "flxQRScanMain",
+        "flxTxtQRCode"
+    ],
+    "clipbounds": false,
+    "containerweight": 100,
+    "enablescrolling": true,
+    "focusskin": "sd9d043524ea4873b318bd44c3d32a80",
+    "id": "flxQRCodeMainUI",
+    "info": null,
+    "isvisible": true,
+    "kuid": "f0cd00b25d4a45a19f57882e8a9722ac",
+    "layouttype": 4,
+    "name": "kony.ui.FlexContainer",
+    "parent": "frmScanQR",
+    "pf": "frmScanQR",
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "wType": "FlexContainer",
+    "widgetalignment": 1,
+    "zindex": 6
+}

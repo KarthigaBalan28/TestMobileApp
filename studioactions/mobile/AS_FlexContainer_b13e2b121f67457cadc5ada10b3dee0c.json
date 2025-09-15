@@ -1,0 +1,61 @@
+{
+    "AS_FlexContainer_b13e2b121f67457cadc5ada10b3dee0c": {
+        "id": "AS_FlexContainer_b13e2b121f67457cadc5ada10b3dee0c",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmDummy",
+            "type": "forms",
+            "platform": "",
+            "KUID": "e758116a66da4ee38b2d71544be0ffeb"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "SET_FORM_WIDGET_PROPERTY_Untitled__fa590e866a774f2ca22164319d332f1d",
+            "type": "SET_WIDGET_PROPERTY",
+            "itemType": "FORM",
+            "itemId": "frmDummy",
+            "widgetId": "flxExtraMenus",
+            "propertyName": "isVisible",
+            "propertyValue": "true",
+            "itemKUID": "e758116a66da4ee38b2d71544be0ffeb",
+            "widgetKUID": "c33ec9314e6145098968cc8a1f209cb3",
+            "isSkinProperty": false,
+            "wType": "FlexContainer",
+            "forkedPlatform": "all",
+            "parentId": null,
+            "widgetPath": "this.view.flxExtraMenus"
+        }, {
+            "id": "MOVE_ACTION_e5d0b70306b94e89af1afeb7ca975fd0",
+            "type": "MOVE_ACTION",
+            "itemType": "FORM",
+            "itemId": "frmDummy",
+            "widgetId": "flxMenusAnim",
+            "itemKUID": "e758116a66da4ee38b2d71544be0ffeb",
+            "widgetKUID": "b645eccdadb5431cb571ef0897e21610",
+            "wType": "FlexContainer",
+            "animationObject": {
+                "bottom": "-20%",
+                "anchorPoint": {},
+                "stepConfig": {
+                    "timingFunction": "kony.anim.EASE"
+                }
+            },
+            "config": {
+                "delay": "0",
+                "iterationCount": 1,
+                "fillMode": "kony.anim.FILL_MODE_FORWARDS",
+                "duration": "250"
+            },
+            "start": "Immediately",
+            "animationId": "MOVE_ACTION_e5d0b70306b94e89af1afeb7ca975fd0",
+            "displayAnimationId": "MOVE_ACTION_e5d0b70306b94e89af1afeb7ca975fd0",
+            "forkedPlatform": "all",
+            "parentId": null,
+            "widgetPath": "this.view.flxMenusAnim"
+        }]
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "AS_FlexContainer_ca6c6318739a481b9f400545056afcfd": {
+        "id": "AS_FlexContainer_ca6c6318739a481b9f400545056afcfd",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "collection",
+            "name": "context"
+        }],
+        "contextObj": {
+            "name": "segRegisteredDevices",
+            "type": "templates",
+            "platform": "",
+            "KUID": "c6bd7296da734aad9bede7cc7fcbfff9"
+        },
+        "language": "js",
+        "actions": []
+    }
+}

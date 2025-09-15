@@ -1,0 +1,63 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "80%"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s6780c4f36544d05b0a43a8b55795675",
+    "_text_": "Button",
+    "_top_": {
+        "type": "string",
+        "value": "0"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "40%"
+    },
+    "canUpdateUI": true,
+    "centerx": {
+        "type": "string",
+        "value": "35%"
+    },
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerId": true,
+    "containerweight": 100,
+    "contentalignment": 5,
+    "desktopweb": {
+        "psp": {}
+    },
+    "disabledSkins": {
+        "blockedUISkin": "sd7fd19c03f040a698b77826f29693e0",
+        "hoverSkin": "s81a377e2c624105bfcae4ccc41927e0"
+    },
+    "displaytext": true,
+    "focusskin": "sb61751e748b4827aeff9158e8f8e282",
+    "id": "btnChangeStatus",
+    "ide_onClick": "AS_Button_d61c9f24d5524d0798cffa8ff3c3fda9",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "fa43365b18dc46e38c959492e6612a46",
+    "name": "kony.ui.Button",
+    "parent": "flxdeviceAction",
+    "pf": "tmpDevicesSegment",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button"
+}

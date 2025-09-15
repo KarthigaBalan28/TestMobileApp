@@ -1,0 +1,51 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizButton",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_margin_": [
+        6,
+        6,
+        6,
+        6
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_right_": {
+        "type": "string",
+        "value": "15%"
+    },
+    "_skin_": "s096f348519b4ed4a7ae4ba6b38c7b13",
+    "_text_": "UPDATE",
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "canUpdateUI": true,
+    "centery": {
+        "type": "string",
+        "value": "50%"
+    },
+    "containerweight": 100,
+    "contentalignment": 4,
+    "displaytext": true,
+    "focusskin": "sb61751e748b4827aeff9158e8f8e282",
+    "id": "btnProfileExpiryReset",
+    "info": null,
+    "iscustomlayout": false,
+    "isvisible": true,
+    "kuid": "c977bcd7f62644f5b943df5bc2e93dfb",
+    "name": "kony.ui.Button",
+    "parent": "flxProfileExpiryAlert",
+    "pf": "frmDummy",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "wType": "Button",
+    "zindex": 1
+}

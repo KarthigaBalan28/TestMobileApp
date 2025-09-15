@@ -1,0 +1,27 @@
+{
+    "AS_UWI_d54d2963238040fdb439fc7c2054050a": {
+        "id": "AS_UWI_d54d2963238040fdb439fc7c2054050a",
+        "type": "ACTION_SEQUENCE",
+        "params": [],
+        "contextObj": {
+            "name": "frmScanQR",
+            "type": "forms",
+            "platform": "",
+            "KUID": "bd55b01a65464adda9ffc8a642ebbc73"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__a9025c118db146bd83dee305bfbe8dd8",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "permissionAlertHandler",
+            "display": "permissionAlertHandler",
+            "inputparams": [{
+                "name": "resp"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

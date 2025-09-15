@@ -1,0 +1,745 @@
+{
+    "classname": "MobileApproveSDK",
+    "definitions": {
+        "apis": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "cd9c9bc19b764413a04098481582b813",
+                    "paramList": [],
+                    "propertyKey": "initiate",
+                    "pw": {
+                        "displayName": "initiate",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "f9c92d77ab00477f808d85e94e0377e4",
+                    "paramList": [],
+                    "propertyKey": "changeUIMode",
+                    "pw": {
+                        "displayName": "changeUIMode",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ge8ab86e4aaf4577b25341b0b8cdb870",
+                    "paramList": [],
+                    "propertyKey": "getUsername",
+                    "pw": {
+                        "displayName": "getUsername",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ic70d3d372764e96961fd2e5ec749e39",
+                    "paramList": [],
+                    "propertyKey": "checkBioAvailablityPublic",
+                    "pw": {
+                        "displayName": "checkBioAvailablityPublic",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "g9efafb18af14c5d8c4a6450cdd31063",
+                    "paramList": [],
+                    "propertyKey": "setBioStatusToEnable",
+                    "pw": {
+                        "displayName": "setBioStatusToEnable",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a50ff71209524f3897901f0612e543de",
+                    "paramList": [],
+                    "propertyKey": "setBioStatusToDisable",
+                    "pw": {
+                        "displayName": "setBioStatusToDisable",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "aecebfe699df495ea82585860d03571a",
+                    "paramList": [],
+                    "propertyKey": "getPinRemainingDays",
+                    "pw": {
+                        "displayName": "getPinRemainingDays",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "e6641ea5ff0245f5acd8941f5b729480",
+                    "paramList": [],
+                    "propertyKey": "getKeyProfileAge",
+                    "pw": {
+                        "displayName": "getKeyProfileAge",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "fb486581f3f4451e839bb8875a00efe5",
+                    "paramList": [],
+                    "propertyKey": "renewContainer",
+                    "pw": {
+                        "displayName": "renewContainer",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ad4b9f4f8b38495486f93143b9e12599",
+                    "paramList": [],
+                    "propertyKey": "deleteUserProfile",
+                    "pw": {
+                        "displayName": "deleteUserProfile",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "g2835254588c488d8091d1a76f8d0412",
+                    "paramList": [],
+                    "propertyKey": "getSecureCode",
+                    "pw": {
+                        "displayName": "getSecureCode",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "d6f02b1c04f04d7f864ad20fe33bc28e",
+                    "paramList": [],
+                    "propertyKey": "logout",
+                    "pw": {
+                        "displayName": "logout",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ab3da0a70e594efea1a4944d37d3b09a",
+                    "paramList": [],
+                    "propertyKey": "getLoginFLowPublic",
+                    "pw": {
+                        "displayName": "getLoginFLowPublic",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "d2e16ba52c424e1fb91ecedd25a90a9f",
+                    "paramList": [],
+                    "propertyKey": "verifyPassword",
+                    "pw": {
+                        "displayName": "verifyPassword",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "j66d6572f6894699999cb8c4298fd617",
+                    "paramList": [],
+                    "propertyKey": "updatePassword",
+                    "pw": {
+                        "displayName": "updatePassword",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ba7330d619d541f895d542afd77aba77",
+                    "paramList": [],
+                    "propertyKey": "isContainerRenewalRequired",
+                    "pw": {
+                        "displayName": "isContainerRenewalRequired",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ia6eccdb876f4f4bbddfb8ef158f4265",
+                    "paramList": [],
+                    "propertyKey": "setNotificationStatus",
+                    "pw": {
+                        "displayName": "setNotificationStatus",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "d9032024d6a44b11892981be65d4b42b",
+                    "paramList": [],
+                    "propertyKey": "getPasswordPolicy",
+                    "pw": {
+                        "displayName": "getPasswordPolicy",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "c8289697d0474c4fb7eab4c778df0b62",
+                    "paramList": [],
+                    "propertyKey": "getDeviceProperty",
+                    "pw": {
+                        "displayName": "getDeviceProperty",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "b26d3e70b3284d778e5dd91be12bb379",
+                    "paramList": [],
+                    "propertyKey": "directClientSignature",
+                    "pw": {
+                        "displayName": "directClientSignature",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "c9bfed9b3e374dd3b778f9fa99897995",
+                    "paramList": [],
+                    "propertyKey": "directClientSignatureWithStatus",
+                    "pw": {
+                        "displayName": "directClientSignatureWithStatus",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "b03c5d99e36243bb90b915d7fffe8aaf",
+                    "paramList": [],
+                    "propertyKey": "getContainerFriendlyName",
+                    "pw": {
+                        "displayName": "getContainerFriendlyName",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ff77d4b12a7a4b3aad9cf714f7519e85",
+                    "paramList": [],
+                    "propertyKey": "getMultiContainerFriendlyName",
+                    "pw": {
+                        "displayName": "getMultiContainerFriendlyName",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a978a243c669415fbe5d2b6a41f6eafa",
+                    "paramList": [],
+                    "propertyKey": "setContainerFriendlyName",
+                    "pw": {
+                        "displayName": "setContainerFriendlyName",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "b637e63856ce4586954ef098ac444180",
+                    "paramList": [],
+                    "propertyKey": "initMultiLoginRegisterFlow",
+                    "pw": {
+                        "displayName": "initMultiLoginRegisterFlow",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "events": {
+            "custom": [
+                {
+                    "group": "General",
+                    "kuid": "b3f664fc62814237b046dd80923e6bc8",
+                    "paramList": [],
+                    "propertyIndex": 1,
+                    "propertyKey": "onSuccessCB",
+                    "pw": {
+                        "displayName": "onSuccessCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "hafd48262d824c7d9fc75cb886337bd7",
+                    "paramList": [],
+                    "propertyIndex": 2,
+                    "propertyKey": "onUpdatePasswordCB",
+                    "pw": {
+                        "displayName": "onUpdatePasswordCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "fa2eddb3c0e54ae28c7b5fae3de2e62b",
+                    "paramList": [],
+                    "propertyIndex": 3,
+                    "propertyKey": "onLoginFlow",
+                    "pw": {
+                        "displayName": "onLoginFlow",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "h3662134c0fc4b4b9f7e83f985651a3a",
+                    "paramList": [],
+                    "propertyIndex": 4,
+                    "propertyKey": "bioStatusCallback",
+                    "pw": {
+                        "displayName": "bioStatusCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "e2971053211b4f8db074e3c0ab3c0257",
+                    "paramList": [],
+                    "propertyIndex": 5,
+                    "propertyKey": "renewContainerExceptionCB",
+                    "pw": {
+                        "displayName": "renewContainerExceptionCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "aee660b41ebc46c28c5847a105a7cf7d",
+                    "paramList": [],
+                    "propertyIndex": 6,
+                    "propertyKey": "genearateOTPSuccess",
+                    "pw": {
+                        "displayName": "genearateOTPSuccess",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "h6cdfd95063c48d683be811061ae4a63",
+                    "paramList": [],
+                    "propertyIndex": 7,
+                    "propertyKey": "genearateOTPFailure",
+                    "pw": {
+                        "displayName": "genearateOTPFailure",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "d20052372f9c478c96ab9987a635b33d",
+                    "paramList": [],
+                    "propertyIndex": 8,
+                    "propertyKey": "secureCodeSuccess",
+                    "pw": {
+                        "displayName": "secureCodeSuccess",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "b285c317999749719a65582fbe067e69",
+                    "paramList": [],
+                    "propertyIndex": 9,
+                    "propertyKey": "secureCodeFailure",
+                    "pw": {
+                        "displayName": "secureCodeFailure",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a53b378f18bf4d0894302e2eaa9c5586",
+                    "paramList": [],
+                    "propertyIndex": 10,
+                    "propertyKey": "onLogout",
+                    "pw": {
+                        "displayName": "onLogout",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "j1106c0517c248d4aa2b54b960f88e9b",
+                    "paramList": [],
+                    "propertyIndex": 11,
+                    "propertyKey": "verifyPasswordCallback",
+                    "pw": {
+                        "displayName": "verifyPasswordCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ba7d8073040a4fe69b93970b575252fa",
+                    "paramList": [],
+                    "propertyIndex": 12,
+                    "propertyKey": "updatePasswordSuccess",
+                    "pw": {
+                        "displayName": "updatePasswordSuccess",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "h557d064224c4ece9737d2f128adfe04",
+                    "paramList": [],
+                    "propertyIndex": 13,
+                    "propertyKey": "updatePasswordFailure",
+                    "pw": {
+                        "displayName": "updatePasswordFailure",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "d44dbc736a2d4359a625616b65b25741",
+                    "paramList": [],
+                    "propertyIndex": 14,
+                    "propertyKey": "renewContainerCallback",
+                    "pw": {
+                        "displayName": "renewContainerCallback",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "hf65b54fd0984433b708f5e505ecf8e0",
+                    "paramList": [],
+                    "propertyIndex": 15,
+                    "propertyKey": "setNotificationStatusSuccessCB",
+                    "pw": {
+                        "displayName": "setNotificationStatusSuccessCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a81d39154c304751a6952736008b9b0a",
+                    "paramList": [],
+                    "propertyIndex": 16,
+                    "propertyKey": "onPasswordPrompt",
+                    "pw": {
+                        "displayName": "onPasswordPrompt",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "a1b740d1ab2b44958df896badcee2c73",
+                    "paramList": [],
+                    "propertyIndex": 17,
+                    "propertyKey": "generateCallbackCB",
+                    "pw": {
+                        "displayName": "generateCallbackCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ee89eb0eb38c4e33b122ee82ba4d5c92",
+                    "paramList": [],
+                    "propertyIndex": 18,
+                    "propertyKey": "dcsCallbackCB",
+                    "pw": {
+                        "displayName": "dcsCallbackCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                },
+                {
+                    "group": "General",
+                    "kuid": "ead945a116684511ab55b1c4415a53a9",
+                    "paramList": [],
+                    "propertyIndex": 19,
+                    "propertyKey": "setNameCallbackCB",
+                    "pw": {
+                        "displayName": "setNameCallbackCB",
+                        "uiRepresentation": "Label-Label-Button-Button"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "event"
+                }
+            ],
+            "passthrough": []
+        },
+        "groups": {
+            "apis": [
+                "General"
+            ],
+            "events": [],
+            "properties": [],
+            "widgets": []
+        },
+        "properties": {
+            "custom": [
+                {
+                    "access": "Write",
+                    "defaultValue": true,
+                    "group": "General",
+                    "kuid": "aba5245b31b84e06a52ca24432f5a50f",
+                    "originalPropertyKey": "isRMSEnabled",
+                    "propertyIndex": 2,
+                    "propertyKey": "isRMSEnabled",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isRMSEnabled",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "boolean",
+                    "value": "true/false"
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "OTP_SMS",
+                    "group": "General",
+                    "kuid": "b2729c1c491044d992a67a4b84d61d37",
+                    "originalPropertyKey": "MFA",
+                    "propertyIndex": 3,
+                    "propertyKey": "MFA",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "MFA",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": false,
+                    "group": "General",
+                    "kuid": "fe7bb3c48ebb41bead6c72cb0b27a19f",
+                    "originalPropertyKey": "isRMSReadOnly",
+                    "propertyIndex": 4,
+                    "propertyKey": "isRMSReadOnly",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "isRMSReadOnly",
+                        "uiRepresentation": "Label-Radiobuttongroup"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "boolean",
+                    "value": "true/false"
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "TS01d4cc80",
+                    "group": "General",
+                    "kuid": "h661fcc495a34221a52070256dbf4213",
+                    "originalPropertyKey": "tmCookieSid",
+                    "propertyIndex": 5,
+                    "propertyKey": "tmCookieSid",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "tmCookieSid",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "C8hDRqP6KY",
+                    "group": "General",
+                    "kuid": "a8b39e84889f49b78f9f6bab27ad098e",
+                    "originalPropertyKey": "tmCookieTag",
+                    "propertyIndex": 6,
+                    "propertyKey": "tmCookieTag",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "tmCookieTag",
+                        "uiRepresentation": "Label-Textbox"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "string",
+                    "value": ""
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "hotp",
+                    "group": "General",
+                    "kuid": "be23e04b161f46eda260f3bec00f3181",
+                    "originalPropertyKey": "otpLabel",
+                    "propertyIndex": 8,
+                    "propertyKey": "otpLabel",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "otpLabel",
+                        "uiRepresentation": "Label-Combobox"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "list selector",
+                    "value": [
+                        "hotp",
+                        "totp"
+                    ]
+                },
+                {
+                    "access": "Write",
+                    "defaultValue": "QR_SCAN",
+                    "group": "General",
+                    "kuid": "he1c03a06bef49e59186276d0c3e7ed1",
+                    "originalPropertyKey": "provisionMode",
+                    "propertyIndex": 8,
+                    "propertyKey": "provisionMode",
+                    "pw": {
+                        "dependencyConditions": {},
+                        "displayName": "provisionMode",
+                        "uiRepresentation": "Label-Combobox"
+                    },
+                    "srcWgtKUID": "d197a90c0019423295e3e404c84d4a83",
+                    "type": "list selector",
+                    "value": [
+                        "ACTIVATION_CODE",
+                        "QR_SCAN"
+                    ]
+                }
+            ],
+            "passthrough": [
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "b36ce5cea0214ba0947e48d3de2f15dc",
+                    "originalPropertyKey": "skin",
+                    "propertyIndex": 1,
+                    "propertyKey": "skin1",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "skin",
+                        "dependencyConditions": {},
+                        "dependentKeysKUIDs": null,
+                        "displayName": "Normal",
+                        "isHiddenInTool": false,
+                        "srcWidget": "flxErrorConfirmPIN",
+                        "wType": "FlexContainer"
+                    },
+                    "srcWgtKUID": "g238db5fe8624f1da502a546f6191168"
+                },
+                {
+                    "access": "Enable",
+                    "group": "General",
+                    "kuid": "ee1d688aebdf46d1ac4f3086a3a2d65d",
+                    "originalPropertyKey": "skin",
+                    "propertyIndex": 7,
+                    "propertyKey": "skin2",
+                    "pw": {
+                        "access": "readwrite",
+                        "category": "skin",
+                        "dependencyConditions": {},
+                        "dependentKeysKUIDs": null,
+                        "displayName": "Normal",
+                        "isHiddenInTool": false,
+                        "srcWidget": "flxOOB",
+                        "wType": "FlexContainer"
+                    },
+                    "srcWgtKUID": "f6f3ea3b19904b06bba252c1a9f2d9e5"
+                }
+            ]
+        },
+        "widgets": {
+            "expose": [],
+            "passthrough": []
+        }
+    },
+    "namespace": "com.hid",
+    "version": "1.0.0"
+}

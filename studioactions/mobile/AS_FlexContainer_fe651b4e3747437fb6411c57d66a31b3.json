@@ -1,0 +1,33 @@
+{
+    "AS_FlexContainer_fe651b4e3747437fb6411c57d66a31b3": {
+        "id": "AS_FlexContainer_fe651b4e3747437fb6411c57d66a31b3",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }],
+        "contextObj": {
+            "name": "frmPreLoginDashboard",
+            "type": "forms",
+            "platform": "",
+            "KUID": "edc956ca7bb54054a87604d801cbc643"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "SEND_EMAIL_b9e1bcb29c7c4ce2a8da067582bafeef",
+            "type": "SEND_EMAIL",
+            "torecipients": ["consumerauth@hidglobal.com"],
+            "ccrecipients": null,
+            "bccrecipients": null,
+            "messagebody": "Please contact me, I am interested in receiving further information about this HID Global  application.",
+            "subject": "I am interested in more information",
+            "ismessagebodyhtml": true
+        }]
+    }
+}

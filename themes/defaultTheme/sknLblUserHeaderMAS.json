@@ -1,0 +1,113 @@
+{
+  "android": {
+    "font_color": "003087f0",
+    "font_name": "NeueHaasUnica-Medium",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "androidwearos": {
+    "font_color": "003087f0",
+    "font_name": "Helvetica",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "background_color": "00000000",
+  "bg_type": "one",
+  "border_color": "00000000",
+  "border_style": "plain",
+  "border_type": 0,
+  "border_width": 0,
+  "desktopweb": {
+    "bottom_left_border_color": "00000000",
+    "bottom_left_border_style": "plain",
+    "bottom_left_border_width": 0,
+    "bottom_right_border_color": "00000000",
+    "bottom_right_border_style": "plain",
+    "bottom_right_border_width": 0,
+    "font_color": "003087f0",
+    "font_name": "Helvetica",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    },
+    "top_left_border_color": "00000000",
+    "top_left_border_style": "plain",
+    "top_left_border_width": 0,
+    "top_right_border_color": "00000000",
+    "top_right_border_style": "plain",
+    "top_right_border_width": 0
+  },
+  "fontSizeInPx": false,
+  "font_color": "fffffff0",
+  "font_name": "Helvetica",
+  "font_size": 175,
+  "font_style": "normal",
+  "font_weight": "bold",
+  "ipad": {
+    "font_color": "003087f0",
+    "font_name": "Helvetica",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "iphone": {
+    "font_color": "003087f0",
+    "font_name": "NeueHaasUnica-Medium",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "isDefaultSkin": false,
+  "kuid": "s41c86d788c84516aa27b8806aaf4166",
+  "tabrcandroid": {
+    "font_color": "003087f0",
+    "font_name": "Helvetica",
+    "font_size": 140,
+    "isForked": true,
+    "text_shadow": {
+      "br": 0,
+      "color": "0000005b",
+      "nm": 0,
+      "x": 0,
+      "y": 0
+    }
+  },
+  "wType": "Label",
+  "watchos": {
+    "font_color": "003087f0",
+    "font_name": "Helvetica",
+    "font_size": 140,
+    "isForked": true
+  }
+}

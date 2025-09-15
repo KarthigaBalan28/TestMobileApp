@@ -1,0 +1,41 @@
+{
+    "AS_Image_a5672b9417274921acccff4c6922d484": {
+        "id": "AS_Image_a5672b9417274921acccff4c6922d484",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }, {
+            "datatype": "string",
+            "name": "x"
+        }, {
+            "datatype": "string",
+            "name": "y"
+        }, {
+            "datatype": "collection",
+            "name": "context"
+        }],
+        "contextObj": {
+            "name": "segRegisteredDevices",
+            "type": "templates",
+            "platform": "",
+            "KUID": "c6bd7296da734aad9bede7cc7fcbfff9"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__aa652d7fcc4746d29b86626ae8c15718",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "imgOptionsonClick",
+            "display": "imgOptionsonClick",
+            "inputparams": [{
+                "name": "eventobject",
+                "datatype": null,
+                "value": " eventobject"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

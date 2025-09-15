@@ -1,0 +1,607 @@
+{
+    "services": [
+        {
+            "serviceId": "8fee194b-79a0-4d57-9d54-6ec7e3620a68",
+            "serviceName": "Copy1HIDPSD2TPPObjects",
+            "serviceETag": "bd7d139a-b4dd-41be-b875-0a9c441969c5",
+            "objects": [
+                {
+                    "objectId": "7729549",
+                    "objectName": "GetEligibleAccountsForConsent",
+                    "objectETag": "c8a3432b-8591-48c8-9af0-a0df51ed3896"
+                },
+                {
+                    "objectId": "7729550",
+                    "objectName": "MoveConsentToINAU",
+                    "objectETag": "f6f7f328-a817-489c-9a93-868ee9e60f26"
+                },
+                {
+                    "objectId": "7729551",
+                    "objectName": "GetPSD2Payments",
+                    "objectETag": "edebaa33-1799-4b7a-9cdf-aa17e9d2965c"
+                },
+                {
+                    "objectId": "7729552",
+                    "objectName": "ValidatePsd2TppToken",
+                    "objectETag": "8b74131d-3d95-4454-a6a8-25166faa8fb6"
+                },
+                {
+                    "objectId": "7729553",
+                    "objectName": "GetInfinityUserDetailsForConsent",
+                    "objectETag": "e1012631-8344-4771-9d70-b85fee015bb6"
+                },
+                {
+                    "objectId": "7729554",
+                    "objectName": "GetPaymentEligibleAccounts",
+                    "objectETag": "690cbe49-be61-4015-879f-9272d2cc9111"
+                },
+                {
+                    "objectId": "7729555",
+                    "objectName": "GetTermsAndConditions",
+                    "objectETag": "3b9e1747-288f-4631-a94f-47285df7b0a0"
+                },
+                {
+                    "objectId": "7729556",
+                    "objectName": "MovePaymentToINAU",
+                    "objectETag": "73a58029-8a13-4202-b2e2-857babc81b33"
+                },
+                {
+                    "objectId": "7729557",
+                    "objectName": "DenyConsnt",
+                    "objectETag": "578095b6-a4fd-47b6-9d24-3267e8f0e5e7"
+                },
+                {
+                    "objectId": "7729558",
+                    "objectName": "UpdateResourceTable",
+                    "objectETag": "5e9863c6-a0ce-46df-9a17-5c9d6c875edd"
+                },
+                {
+                    "objectId": "7729559",
+                    "objectName": "GetPSD2AccountListForPayments",
+                    "objectETag": "52d1be08-4d9a-41c2-92b2-1e6e1ba03cdb"
+                },
+                {
+                    "objectId": "7729560",
+                    "objectName": "DenyPayments",
+                    "objectETag": "3fba94ae-c22e-46fe-9c48-ed929945efa5"
+                },
+                {
+                    "objectId": "7729561",
+                    "objectName": "ApproveConsent",
+                    "objectETag": "ef607b84-6f92-487e-bc6f-a9ad9fb247f0"
+                },
+                {
+                    "objectId": "7729562",
+                    "objectName": "ApprovePayments",
+                    "objectETag": "fe9cf882-40b6-4703-889e-a16dcde2be2b"
+                },
+                {
+                    "objectId": "7729563",
+                    "objectName": "GetTPPConsentDetails",
+                    "objectETag": "ab99cd31-fba7-49b4-af65-f1042ea2f0bb"
+                }
+            ]
+        },
+        {
+            "serviceId": "c9cd9772-a623-4f24-953a-d5e61a505842",
+            "serviceName": "HIDAuthService",
+            "serviceETag": "e41220bc-a9b8-4d18-b961-f978869929b3",
+            "objects": [
+                {
+                    "objectId": "1717930",
+                    "objectName": "ApproveRequest",
+                    "objectETag": "d7041a9a-224a-4cda-ad56-b02654f2115d"
+                },
+                {
+                    "objectId": "1717931",
+                    "objectName": "OTPRequest",
+                    "objectETag": "48d84a66-ab41-4aac-b807-3af1293de71b"
+                },
+                {
+                    "objectId": "1718050",
+                    "objectName": "Devices",
+                    "objectETag": "5f1ad78c-072f-499c-bc7f-530205a3b67d"
+                },
+                {
+                    "objectId": "1857173",
+                    "objectName": "ApproveStatus",
+                    "objectETag": "fad48443-f688-4c1e-95cd-74c0119b2ce6"
+                },
+                {
+                    "objectId": "6120792",
+                    "objectName": "RMScall",
+                    "objectETag": "7b6cdb3b-c462-4bd1-9366-e70c22a28214"
+                },
+                {
+                    "objectId": "6120793",
+                    "objectName": "sessionLoginStep",
+                    "objectETag": "5bbf6d33-fc0a-4c42-822a-792fde3c8ae5"
+                },
+                {
+                    "objectId": "7569725",
+                    "objectName": "GetClientIp",
+                    "objectETag": "7bfbcca4-284b-44a8-8fe5-893efd919bab"
+                },
+                {
+                    "objectId": "7694621",
+                    "objectName": "ValidateSoftToken",
+                    "objectETag": "62563914-b2ce-4e44-965d-b1bd8c915bd8"
+                },
+                {
+                    "objectId": "7751087",
+                    "objectName": "SearchUser",
+                    "objectETag": "c5ad7b6d-8857-4bc3-af41-4ce0ff1cde46"
+                }
+            ]
+        },
+        {
+            "serviceId": "a1197070-2517-4590-b5c7-6d11a59f617f",
+            "serviceName": "HIDObjects",
+            "serviceETag": "e5f1bf4e-200e-4aac-a2d9-eaae0916f688",
+            "objects": [
+                {
+                    "objectId": "1673298",
+                    "objectName": "ActivationCodeValidation",
+                    "objectETag": "e96da76e-58f1-4c67-9ef1-939f68cd3bf1"
+                },
+                {
+                    "objectId": "1686802",
+                    "objectName": "AddPasswordAuthenticator",
+                    "objectETag": "8826a648-441e-4e57-817b-a8c80d327ccc"
+                },
+                {
+                    "objectId": "1686813",
+                    "objectName": "AddOOBAuthenticator",
+                    "objectETag": "99b99f2b-1425-4ed4-82fb-f683a1f13d13"
+                },
+                {
+                    "objectId": "1686897",
+                    "objectName": "ApproveDeviceRegistration",
+                    "objectETag": "5c0f2ace-ed15-4756-8a4c-f1b623b9cd10"
+                },
+                {
+                    "objectId": "1705980",
+                    "objectName": "SendOOB",
+                    "objectETag": "c7340043-18f6-4b37-bc1a-52168bb1279b"
+                },
+                {
+                    "objectId": "1705986",
+                    "objectName": "ValidateOOB",
+                    "objectETag": "ddb4f76a-ee0d-42b4-a179-1e1f330f6d4a"
+                },
+                {
+                    "objectId": "1705987",
+                    "objectName": "ValidateOTP",
+                    "objectETag": "0ece07ce-d449-49a5-9975-7de463b9d708"
+                },
+                {
+                    "objectId": "1706230",
+                    "objectName": "SearchHardwareDevice",
+                    "objectETag": "9ded9fea-f6f7-4647-8563-82391ce009d7"
+                },
+                {
+                    "objectId": "1706499",
+                    "objectName": "AddHardwareDeviceToUser",
+                    "objectETag": "c840b9ca-ae26-4abd-aec0-210c8dec1f8a"
+                },
+                {
+                    "objectId": "1706500",
+                    "objectName": "AddHardwareAuthenticator",
+                    "objectETag": "fa956530-8234-4b67-b79d-100dd4f294d8"
+                },
+                {
+                    "objectId": "1760821",
+                    "objectName": "DeviceRegistrationPolling",
+                    "objectETag": "37430b65-ef83-48b7-a196-a60bd9a3574a"
+                },
+                {
+                    "objectId": "1802324",
+                    "objectName": "ApproveStatusPolling",
+                    "objectETag": "d998fdb1-ebdd-466a-a277-24b35bbf2d8d"
+                },
+                {
+                    "objectId": "1840820",
+                    "objectName": "HIDApproveInitiation",
+                    "objectETag": "b2ff8103-ba81-48be-b67d-e62d3ee74c5e"
+                },
+                {
+                    "objectId": "1857312",
+                    "objectName": "SearchDevices",
+                    "objectETag": "e0f94df8-47b8-4948-80fb-5609c60f292a"
+                },
+                {
+                    "objectId": "1881333",
+                    "objectName": "UpdateDeviceStatus",
+                    "objectETag": "ef7b85ae-5264-4477-a801-fb07882ef1af"
+                },
+                {
+                    "objectId": "1997601",
+                    "objectName": "PasswordPolicy",
+                    "objectETag": "93c8d668-a3b8-40d0-96bc-cd949d8b7d5f"
+                },
+                {
+                    "objectId": "3893384",
+                    "objectName": "SearchAndAddHWDevice",
+                    "objectETag": "9f62ad54-ade2-45de-b864-882f8bf67bbc"
+                },
+                {
+                    "objectId": "3893385",
+                    "objectName": "resources",
+                    "objectETag": "ca34b755-c24d-4968-80cd-e8c5e768f87d"
+                },
+                {
+                    "objectId": "3893386",
+                    "objectName": "status",
+                    "objectETag": "591725c4-7400-4b83-9a56-dbc927773f6f"
+                },
+                {
+                    "objectId": "3915047",
+                    "objectName": "AddAllOOBAuth",
+                    "objectETag": "f43ff91d-357e-4386-9d6e-7c98d58c10c1"
+                },
+                {
+                    "objectId": "7564505",
+                    "objectName": "ScimSample",
+                    "objectETag": "f70b2987-f619-45a7-915a-764e9ffe6ac7"
+                },
+                {
+                    "objectId": "7564506",
+                    "objectName": "authenticators",
+                    "objectETag": "96fd1c74-b49c-4094-9eb8-62e85c18a3c0"
+                },
+                {
+                    "objectId": "7730292",
+                    "objectName": "AddAuthenticatorTXOOB",
+                    "objectETag": "d74519d0-aa91-4255-96ba-f86fd76a72c5"
+                },
+                {
+                    "objectId": "7734788",
+                    "objectName": "AddAllOOBAuthNew",
+                    "objectETag": "197dfe06-1bbe-48af-84c3-238b0e9a0bf4"
+                }
+            ]
+        },
+        {
+            "serviceId": "44493c74-c7ca-4a6d-89f1-522e90076679",
+            "serviceName": "HIDPSD2TPPObjects",
+            "serviceETag": "faf702a6-21d9-42e7-9a35-e54d4cb89de0",
+            "objects": [
+                {
+                    "objectId": "7729414",
+                    "objectName": "ApproveConsent",
+                    "objectETag": "0692ffee-e338-404b-928a-788f8a521a0d"
+                },
+                {
+                    "objectId": "7729415",
+                    "objectName": "DenyConsnt",
+                    "objectETag": "00edaaa2-db62-4237-8e87-dddfc8072652"
+                },
+                {
+                    "objectId": "7729416",
+                    "objectName": "GetEligibleAccountsForConsent",
+                    "objectETag": "b2b97a21-f2aa-4599-a1b4-98520f64b01a"
+                },
+                {
+                    "objectId": "7729417",
+                    "objectName": "GetInfinityUserDetailsForConsent",
+                    "objectETag": "25acb219-db00-41c4-990f-f3fef15192d9"
+                },
+                {
+                    "objectId": "7729418",
+                    "objectName": "GetTPPConsentDetails",
+                    "objectETag": "6c3f6b1c-e4dc-4f45-9dfd-a525243bb881"
+                },
+                {
+                    "objectId": "7729419",
+                    "objectName": "MoveConsentToINAU",
+                    "objectETag": "26ccbc58-1299-4909-b5ea-831e20823c57"
+                },
+                {
+                    "objectId": "7729420",
+                    "objectName": "ValidatePsd2TppToken",
+                    "objectETag": "bdaed868-0617-4734-962d-a90fb63f94ff"
+                },
+                {
+                    "objectId": "7729448",
+                    "objectName": "ApprovePayments",
+                    "objectETag": "2b548014-e9bc-4018-a06a-aeb726240705"
+                },
+                {
+                    "objectId": "7729453",
+                    "objectName": "DenyPayments",
+                    "objectETag": "11a9d4db-4abf-4765-98b1-8151d0bb1102"
+                },
+                {
+                    "objectId": "7729457",
+                    "objectName": "GetPaymentEligibleAccounts",
+                    "objectETag": "2b91eeb9-1538-4e25-9da5-b140bc3e78d1"
+                },
+                {
+                    "objectId": "7729465",
+                    "objectName": "GetPSD2Payments",
+                    "objectETag": "67216000-9f93-4916-9f60-c1ce6e538b79"
+                },
+                {
+                    "objectId": "7729469",
+                    "objectName": "GetPSD2AccountListForPayments",
+                    "objectETag": "afca7ba4-c2fe-4160-9540-cfc573f9be9a"
+                },
+                {
+                    "objectId": "7729473",
+                    "objectName": "GetTermsAndConditions",
+                    "objectETag": "c8a3e3d7-8b78-4e38-aace-9f987d2872ae"
+                },
+                {
+                    "objectId": "7729477",
+                    "objectName": "UpdateResourceTable",
+                    "objectETag": "f3dc5eb8-a195-4e05-9ec0-1fc8361b27a8"
+                },
+                {
+                    "objectId": "7729536",
+                    "objectName": "MovePaymentToINAU",
+                    "objectETag": "0d40c20f-ab13-4463-bdfe-4f9d35332874"
+                }
+            ]
+        },
+        {
+            "serviceId": "ee0d8025-b7c9-4226-be81-f9609621fbd3",
+            "serviceName": "HIDRMSPayments",
+            "serviceETag": "d1a00fd6-3a37-4cae-b3c5-4ac454e5ff75",
+            "objects": [
+                {
+                    "objectId": "7245588",
+                    "objectName": "PaymentSign",
+                    "objectETag": "dc31a4af-2577-42bc-92a8-bea0ecd79e5e"
+                },
+                {
+                    "objectId": "7245589",
+                    "objectName": "PaymentUpdate",
+                    "objectETag": "d43d8ca9-7d67-48c3-a7d3-cfe35032522a"
+                },
+                {
+                    "objectId": "7249446",
+                    "objectName": "PaymentCreate",
+                    "objectETag": "d842380b-e6c6-452a-9570-b119b7fc6940"
+                }
+            ]
+        },
+        {
+            "serviceId": "c9e1c5b5-8f63-49bc-b9a1-45f015b66ae8",
+            "serviceName": "HIDRMSService",
+            "serviceETag": "46e8029b-3ef3-40c3-b0bd-c0d733d773ca",
+            "objects": [
+                {
+                    "objectId": "6371207",
+                    "objectName": "RMSSessionService",
+                    "objectETag": "c35c8b57-411d-4530-905c-cb6a7be2ed0b"
+                },
+                {
+                    "objectId": "6371297",
+                    "objectName": "RMSActionCreate",
+                    "objectETag": "eb7d14ca-9971-41f9-8f5e-c5c37d0e91bd"
+                },
+                {
+                    "objectId": "6371311",
+                    "objectName": "RMSActionSign",
+                    "objectETag": "c8c5a361-a60c-46cf-bdb2-0153d21e6f65"
+                },
+                {
+                    "objectId": "6371317",
+                    "objectName": "RMSActionComplete",
+                    "objectETag": "3cc40c83-2a41-4d23-9c25-fccce81e08bd"
+                }
+            ]
+        },
+        {
+            "serviceId": "af220ac2-620a-4b3c-b4ac-124982a2dca6",
+            "serviceName": "HIDTransactionSigning",
+            "serviceETag": "8bf63c0a-b101-4572-a65c-c9770af872c8",
+            "objects": [
+                {
+                    "objectId": "3024056",
+                    "objectName": "ApproveRequest",
+                    "objectETag": "ccaa97d7-6f1b-45f6-8beb-851435ab5e1e"
+                },
+                {
+                    "objectId": "3024057",
+                    "objectName": "ApproveStatus",
+                    "objectETag": "c5b52756-beed-4f67-b32f-9700d8f493c4"
+                },
+                {
+                    "objectId": "3024058",
+                    "objectName": "AprroveTransactInitiate",
+                    "objectETag": "3b2388a6-2111-4998-a174-8834d7eff03f"
+                },
+                {
+                    "objectId": "3024059",
+                    "objectName": "ChallengeValidation",
+                    "objectETag": "5469d44f-5e85-4513-9e6d-ff96b451a184"
+                },
+                {
+                    "objectId": "3024060",
+                    "objectName": "Devices",
+                    "objectETag": "e87e4228-e93b-4c07-9898-addc2d6646d4"
+                },
+                {
+                    "objectId": "3024061",
+                    "objectName": "GenerateChallenge",
+                    "objectETag": "7eb570ab-c479-4050-8cfa-566665ea4018"
+                },
+                {
+                    "objectId": "3024062",
+                    "objectName": "OTPRequest",
+                    "objectETag": "d50891b6-1b64-45d9-968d-39da540e6b98"
+                },
+                {
+                    "objectId": "3024063",
+                    "objectName": "SignatureValidation",
+                    "objectETag": "1c55daf9-76bf-46a4-a606-7bacea6b5659"
+                },
+                {
+                    "objectId": "3024064",
+                    "objectName": "User",
+                    "objectETag": "a5bb06db-66c8-4883-81a8-09a820105949"
+                },
+                {
+                    "objectId": "3942598",
+                    "objectName": "SendTXOOBSMS",
+                    "objectETag": "c0a941ff-5160-468b-82c4-710a3e18d44e"
+                },
+                {
+                    "objectId": "3942599",
+                    "objectName": "attributes",
+                    "objectETag": "7897cdc6-3787-4ff2-8e5e-b03d9b6c9e58"
+                },
+                {
+                    "objectId": "3947779",
+                    "objectName": "ValidateSMSOTP",
+                    "objectETag": "1fe29dc7-7c3a-4475-9194-08ce58f90ede"
+                },
+                {
+                    "objectId": "7538249",
+                    "objectName": "GetHostAndTenant",
+                    "objectETag": "85962ca9-80bf-4ee5-a0d4-b6145c090326"
+                }
+            ]
+        },
+        {
+            "serviceId": "a2ea6aad-0733-4229-9d1c-2231fd701688",
+            "serviceName": "HIDUserAdministration",
+            "serviceETag": "2a26d1e0-a145-4a0a-8d01-7ad2b46ba27b",
+            "objects": [
+                {
+                    "objectId": "1826045",
+                    "objectName": "UserAccountReset",
+                    "objectETag": "c0f9205c-4cf5-49dc-b17d-49061a216ff8"
+                },
+                {
+                    "objectId": "1857944",
+                    "objectName": "ChangeAuthenticatorStatus",
+                    "objectETag": "8e5fee6c-5d11-4b58-8888-4b9593c09f26"
+                },
+                {
+                    "objectId": "3047599",
+                    "objectName": "Authenticators",
+                    "objectETag": "dcfd516c-5b0a-4055-a92d-5b247d7c2e04"
+                },
+                {
+                    "objectId": "3058287",
+                    "objectName": "ResetAuthenticatorFailureCount",
+                    "objectETag": "384a4458-8e8e-4ba9-ba45-137c1b5cf795"
+                },
+                {
+                    "objectId": "3122659",
+                    "objectName": "ResetAuthFailCount",
+                    "objectETag": "a97c202f-d734-4f86-b447-586c5f7cf270"
+                }
+            ]
+        },
+        {
+            "serviceId": "d6f37c79-9f23-45f3-894d-839e5265fe09",
+            "serviceName": "HIDUserManagement",
+            "serviceETag": "4cb8d7ab-3d4f-4d99-99bc-79d1c8e5c131",
+            "objects": [
+                {
+                    "objectId": "1705356",
+                    "objectName": "ChangePassword",
+                    "objectETag": "073ba179-73c9-447f-b95a-9345af96d829"
+                },
+                {
+                    "objectId": "1878156",
+                    "objectName": "SearchDevices",
+                    "objectETag": "92a8c4d3-0301-498f-894e-d87eabc71899"
+                },
+                {
+                    "objectId": "1887865",
+                    "objectName": "RegisterDevice",
+                    "objectETag": "009e7d40-3352-4d5d-bc64-e65aae3cc348"
+                },
+                {
+                    "objectId": "1937686",
+                    "objectName": "UpdateDeviceStatus",
+                    "objectETag": "231d435e-2e27-4ab0-be89-3694001c2692"
+                },
+                {
+                    "objectId": "1941844",
+                    "objectName": "UpdateDeviceName",
+                    "objectETag": "3d8e8e4f-7763-414b-9ec1-0180c3d6bf2f"
+                },
+                {
+                    "objectId": "1975473",
+                    "objectName": "DeviceRegistrationPolling",
+                    "objectETag": "d3e205a1-298b-45f9-a7ef-5205672af732"
+                },
+                {
+                    "objectId": "1984256",
+                    "objectName": "PasswordPolicy",
+                    "objectETag": "d232539e-665a-4de7-b242-4123d3d0f18d"
+                },
+                {
+                    "objectId": "5145275",
+                    "objectName": "getPINExpiryAge",
+                    "objectETag": "d0bc43c3-4bf7-4659-8628-300ee77609c0"
+                },
+                {
+                    "objectId": "6852279",
+                    "objectName": "UpdateUserInfo",
+                    "objectETag": "9728ee59-04f7-4a85-a6d6-8ca711f5b340"
+                },
+                {
+                    "objectId": "7569512",
+                    "objectName": "DeleteDevice",
+                    "objectETag": "f91c0cd3-61bc-4d47-862e-b4c65fdb7a53"
+                },
+                {
+                    "objectId": "7570493",
+                    "objectName": "AssignUnassignDevice",
+                    "objectETag": "b39f6cbb-c155-49de-9c72-c8ea578f1883"
+                }
+            ]
+        },
+        {
+            "serviceId": "0d701fa3-4b86-4699-bd87-20e9fcc6fb8e",
+            "serviceName": "IDVOnboarding",
+            "serviceETag": "9631cdbb-1a86-4979-96c5-ab3e9366b232",
+            "objects": [
+                {
+                    "objectId": "2732061",
+                    "objectName": "DeleteUser",
+                    "objectETag": "e756c2bc-2734-4eb5-a485-a04167d5502b"
+                },
+                {
+                    "objectId": "2751044",
+                    "objectName": "UserAPIs",
+                    "objectETag": "78bf6636-a7fe-4993-969d-da69a52029e8"
+                },
+                {
+                    "objectId": "2796191",
+                    "objectName": "AppLinkStatus",
+                    "objectETag": "9a9b204e-12c7-4122-be98-f2db62729533"
+                },
+                {
+                    "objectId": "2801097",
+                    "objectName": "SendAppLink",
+                    "objectETag": "6841e652-7d22-47a0-8643-0581f634b080"
+                },
+                {
+                    "objectId": "3116170",
+                    "objectName": "CreateUser",
+                    "objectETag": "615447be-128e-4046-80fb-8847c1fec0d8"
+                },
+                {
+                    "objectId": "3154246",
+                    "objectName": "ValidateOOB",
+                    "objectETag": "e866c294-683d-4cff-b83f-841b455a5351"
+                },
+                {
+                    "objectId": "3162483",
+                    "objectName": "SendOtpToUser",
+                    "objectETag": "3acc0bc0-7840-4393-bb01-aca8349b29fa"
+                }
+            ]
+        }
+    ],
+    "appInfo": {
+        "serviceDocEtag": "0000018F4D788C68"
+    }
+}

@@ -1,0 +1,81 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizLabel",
+    "DNDConfig": null,
+    "_height_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "50px"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_skin_": "s9faaa1e25c7478e86defc6c2987eedd",
+    "_text_": "My Accounts",
+    "_top_": {
+        "type": "string",
+        "value": "4.52%"
+    },
+    "_width_": {
+        "type": "ref",
+        "value": "preferred"
+    },
+    "_wrapping_": 2,
+    "android": {
+        "textStyle": {
+            "letterSpacing": "-0.28125",
+            "lineSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "canUpdateUI": true,
+    "containerweight": 100,
+    "contentalignment": 4,
+    "focusskin": "s5dc53f53b77446f98d849afe7e44006",
+    "id": "lblMyAccounts",
+    "info": null,
+    "ipad": {
+        "psp": {
+            "wrapping": 2
+        },
+        "textStyle": {
+            "baseline": 0,
+            "letterSpacing": "-0.28125",
+            "lineSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "iphone": {
+        "psp": {
+            "wrapping": 2
+        },
+        "textStyle": {
+            "baseline": 0,
+            "letterSpacing": "-0.28125",
+            "lineSpacing": 0,
+            "strikeThrough": false
+        }
+    },
+    "isvisible": true,
+    "kuid": "f31a2a493f664627b8967dfe02c3e914",
+    "masterType": 1,
+    "name": "kony.ui.Label",
+    "parent": "flxHorizontalMyAccount",
+    "pf": "frmBankDashboard",
+    "texti18n": "i18n.hid.mb.fundTransfer.myAccounts",
+    "textstyle": {},
+    "tooltip": "",
+    "wType": "Label",
+    "zindex": 15
+}

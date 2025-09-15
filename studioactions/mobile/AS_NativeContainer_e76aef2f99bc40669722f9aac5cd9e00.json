@@ -1,0 +1,23 @@
+{
+    "AS_NativeContainer_e76aef2f99bc40669722f9aac5cd9e00": {
+        "id": "AS_NativeContainer_e76aef2f99bc40669722f9aac5cd9e00",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmScanQRForApprove",
+            "type": "forms",
+            "platform": null,
+            "KUID": "j19c248a86134fc199b790c89ef1212a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onCreated_b429d81b21e64251b861113134ec9f2e",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.scan(eventobject);",
+            "callbackType": null
+        }]
+    }
+}

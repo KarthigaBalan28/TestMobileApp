@@ -1,0 +1,23 @@
+{
+    "AS_Form_fbe130d7c8484f49a6191e1ddb876ab2": {
+        "id": "AS_Form_fbe130d7c8484f49a6191e1ddb876ab2",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmTransfer",
+            "type": "forms",
+            "platform": "",
+            "KUID": "j9ed1049bfcb49efa854c22a4c80b8c6"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_jf2663a6867c470ba9cbe16b0c5c2e9e",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.init();",
+            "parentId": null
+        }]
+    }
+}

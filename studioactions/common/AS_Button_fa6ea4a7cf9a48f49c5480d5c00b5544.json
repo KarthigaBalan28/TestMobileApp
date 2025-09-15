@@ -1,0 +1,29 @@
+{
+    "AS_Button_fa6ea4a7cf9a48f49c5480d5c00b5544": {
+        "id": "AS_Button_fa6ea4a7cf9a48f49c5480d5c00b5544",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "userwidgetmodel",
+            "type": "userwidgets",
+            "KUID": "i3f1a49516b14d7289817bf3bac034b0"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "INVOKE_FUNCTION__c84213f27f064c4e9a309a3dfc5aa0bc",
+            "type": "INVOKE_FUNCTION",
+            "sequenceKUID": "validateTransactionOTP",
+            "display": "validateTransactionOTP",
+            "inputparams": [{
+                "name": "otp"
+            }],
+            "parentId": null,
+            "callbackType": null,
+            "disabled": null,
+            "source": "controller"
+        }]
+    }
+}

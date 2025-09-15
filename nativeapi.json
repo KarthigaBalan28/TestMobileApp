@@ -1,0 +1,129 @@
+{
+    "NativeFunctionAPI": {
+        "iOS": {
+            "11.0": {},
+            "14.3": {},
+            "14.0": {},
+            "15.0": {},
+            "16.0": {
+                "Kony_FileStorage-iOS-16.0": {
+                    "title": "Kony_FileStorage",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_FileStorage-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "Kony_SDKCommons-iOS-16.0": {
+                    "title": "Kony_SDKCommons",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SDKCommons-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "Kony_SyncV2-iOS-16.0": {
+                    "title": "Kony_SyncV2",
+                    "platform": "iOS",
+                    "os": "16.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SyncV2-iOS-16.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            },
+            "17.0": {
+                "KonyBarcodeDetector-iOS-17.0": {
+                    "title": "KonyBarcodeDetector",
+                    "platform": "iOS",
+                    "os": "17.0",
+                    "isDefault": false,
+                    "filename": "KonyBarcodeDetector-iOS-17.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            },
+            "18.0": {
+                "HID_Approve_SDK-iOS-18.0": {
+                    "title": "HID_Approve_SDK",
+                    "platform": "iOS",
+                    "os": "18.0",
+                    "isDefault": false,
+                    "filename": "HID_Approve_SDK-iOS-18.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "HIDApproveSDKWrapper-iOS-18.0": {
+                    "title": "HIDApproveSDKWrapper",
+                    "platform": "iOS",
+                    "os": "18.0",
+                    "isDefault": false,
+                    "filename": "HIDApproveSDKWrapper-iOS-18.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "HIDRMSWrapper-iOS-18.0": {
+                    "title": "HIDRMSWrapper",
+                    "platform": "iOS",
+                    "os": "18.0",
+                    "isDefault": false,
+                    "filename": "HIDRMSWrapper-iOS-18.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                },
+                "ThreatMark-iOS-18.0": {
+                    "title": "ThreatMark",
+                    "platform": "iOS",
+                    "os": "18.0",
+                    "isDefault": false,
+                    "filename": "ThreatMark-iOS-18.0.zip",
+                    "nfiversion": "3.0",
+                    "enable": true
+                }
+            }
+        },
+        "Android": {
+            "4.0": {
+                "Kony_FileStorage-Android-4.0": {
+                    "title": "Kony_FileStorage",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_FileStorage-Android-4.0.zip",
+                    "enable": true
+                },
+                "Kony_SDKCommons-Android-4.0": {
+                    "title": "Kony_SDKCommons",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SDKCommons-Android-4.0.zip",
+                    "enable": true
+                },
+                "Kony_SyncV2-Android-4.0": {
+                    "title": "Kony_SyncV2",
+                    "platform": "Android",
+                    "os": "4.0",
+                    "ci": true,
+                    "isDefault": true,
+                    "filename": "Kony_SyncV2-Android-4.0.zip",
+                    "enable": true
+                }
+            },
+            "1.0": {},
+            "7.1": {}
+        }
+    },
+    "Metadata": {
+        "Version": {
+            "iOS": "3.0"
+        }
+    }
+}

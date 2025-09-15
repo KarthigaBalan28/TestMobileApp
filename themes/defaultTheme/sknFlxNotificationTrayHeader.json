@@ -1,0 +1,113 @@
+{
+  "android": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "border_color": "ffffffff",
+    "border_style": "rc",
+    "border_type": 0,
+    "border_width": 1,
+    "isForked": true,
+    "shadow": {
+      "br": 0,
+      "color": "ffffffff",
+      "inner": false,
+      "nm": 0,
+      "x": 1,
+      "y": 1
+    }
+  },
+  "androidwearos": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "border_color": "ffffffff",
+    "border_style": "rc",
+    "border_type": 0,
+    "border_width": 1,
+    "isForked": true
+  },
+  "background_color": "00000000",
+  "bg_type": "one",
+  "border_color": "000000ff",
+  "border_style": "plain",
+  "border_type": 0,
+  "border_width": 0,
+  "desktopweb": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "bottom_left_border_color": "000000ff",
+    "bottom_left_border_style": "plain",
+    "bottom_left_border_width": 0,
+    "bottom_right_border_color": "000000ff",
+    "bottom_right_border_style": "plain",
+    "bottom_right_border_width": 0,
+    "isForked": true,
+    "shadow": {
+      "br": 0,
+      "color": "ffffffff",
+      "inner": false,
+      "nm": 0,
+      "x": 1,
+      "y": 1
+    },
+    "top_left_border_color": "000000ff",
+    "top_left_border_style": "plain",
+    "top_left_border_width": 0,
+    "top_right_border_color": "000000ff",
+    "top_right_border_style": "plain",
+    "top_right_border_width": 0
+  },
+  "ipad": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "border_color": "ffffffff",
+    "border_style": "rc",
+    "border_type": 0,
+    "border_width": 1,
+    "isForked": true,
+    "shadow": {
+      "br": 0,
+      "color": "ffffffff",
+      "inner": false,
+      "nm": 0,
+      "x": 1,
+      "y": 1
+    }
+  },
+  "iphone": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "border_color": "ffffffff",
+    "border_style": "rc",
+    "border_type": 0,
+    "border_width": 1,
+    "isForked": true,
+    "shadow": {
+      "br": 0,
+      "color": "ffffffff",
+      "inner": false,
+      "nm": 0,
+      "x": 1,
+      "y": 1
+    }
+  },
+  "isDefaultSkin": false,
+  "kuid": "sd158229b88c42cf9c9ba73a4f0d5af2",
+  "tabrcandroid": {
+    "background_color": "c2e1ff68",
+    "bg_type": "one",
+    "border_color": "ffffffff",
+    "border_style": "rc",
+    "border_type": 0,
+    "border_width": 1,
+    "isForked": true,
+    "shadow": {
+      "br": 0,
+      "color": "ffffffff",
+      "inner": false,
+      "nm": 0,
+      "x": 1,
+      "y": 1
+    }
+  },
+  "wType": "FlexContainer"
+}

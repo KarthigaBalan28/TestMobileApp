@@ -1,0 +1,107 @@
+{
+    "@class": "com.kony.gen.viz.model.component.KVizUserWidget",
+    "DNDConfig": null,
+    "_children_": [],
+    "_height_": {
+        "type": "string",
+        "value": "8%"
+    },
+    "_left_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_margin_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_orientation_": 1,
+    "_padding_": [
+        0,
+        0,
+        0,
+        0
+    ],
+    "_percent_": true,
+    "_skin_": "s8cb58923fd24c8d9936f554725ee237",
+    "_top_": {
+        "type": "string",
+        "value": "0dp"
+    },
+    "_width_": {
+        "type": "string",
+        "value": "100%"
+    },
+    "areflexpropsreferenced": false,
+    "autogrowmode": 0,
+    "canUpdateUI": true,
+    "clipbounds": true,
+    "containerweight": 0,
+    "dataDiffs": {
+        "Demoheader": {
+            "__events__": {},
+            "__info__": {
+                "isRoot": true,
+                "kuid": "cfffb7cec7d34568953647c4edb37427",
+                "srcKUID": "dd31a7d15ca248a286df9be7ca3e1c7c",
+                "wType": "FlexContainer"
+            },
+            "top": {
+                "Default": {
+                    "type": "string",
+                    "value": "0dp"
+                }
+            },
+            "zIndex": {
+                "Default": 100
+            }
+        },
+        "imgLogo": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "c3d77ad370b644418b8fa2f5329c00fc",
+                "srcKUID": "hb8703882d694751a9af695ff09c64ba",
+                "wType": "Image"
+            },
+            "src": "bank_portal_logo.png"
+        },
+        "imgLogout": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ccf7d89c342140d7b60cbf692a63ae41",
+                "srcKUID": "b39e8b1e9a71446682c9c36d991023ec",
+                "wType": "Image"
+            },
+            "src": "logout_60.png"
+        },
+        "lblHeader": {
+            "__events__": {},
+            "__info__": {
+                "kuid": "ha9d4560bc1f4e34a82a57a4f659aa62",
+                "srcKUID": "f2b6e964d9fc4e63a012c27c0b7a942b",
+                "wType": "Label"
+            }
+        }
+    },
+    "enablescrolling": true,
+    "id": "Demoheader",
+    "info": null,
+    "iscustomlayout": false,
+    "isdatareferenced": false,
+    "isvisible": true,
+    "kuid": "cfffb7cec7d34568953647c4edb37427",
+    "layouttype": 2,
+    "masterType": 0,
+    "name": "kony.ui.UserWidgetInstance",
+    "parent": "flxMain",
+    "pf": "frmDummy",
+    "retaincontentalignment": false,
+    "retainflexpositionproperties": false,
+    "retainflowhorizontalalignment": false,
+    "snapgridsize": 10,
+    "snaptogrid": true,
+    "sourceUserWidget": "dd31a7d15ca248a286df9be7ca3e1c7c",
+    "wType": "UserWidgetInstance",
+    "zindex": 100
+}

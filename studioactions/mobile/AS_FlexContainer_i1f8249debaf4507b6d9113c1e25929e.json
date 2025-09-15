@@ -1,0 +1,23 @@
+{
+    "AS_FlexContainer_i1f8249debaf4507b6d9113c1e25929e": {
+        "id": "AS_FlexContainer_i1f8249debaf4507b6d9113c1e25929e",
+        "type": "ACTION_SEQUENCE",
+        "params": [{
+            "datatype": "collection",
+            "name": "eventobject"
+        }],
+        "contextObj": {
+            "name": "frmScanQRForApprove",
+            "type": "forms",
+            "platform": null,
+            "KUID": "j19c248a86134fc199b790c89ef1212a"
+        },
+        "language": "js",
+        "actions": [{
+            "id": "ADD_SNIPPET_ide_onClick_ed36126f321c46b1b357c58cc41427a6",
+            "type": "ADD_SNIPPET",
+            "codeSnippet": "this.stopScan();\nthis.onClickClose();",
+            "callbackType": null
+        }]
+    }
+}
